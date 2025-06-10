@@ -1,0 +1,3 @@
+A web hosting service is a type of Internet hosting service that hosts websites for clients, i.e. it offers the facilities required for them to create and maintain a site and makes it accessible on the World Wide Web. Companies providing web hosting services are sometimes called web hosts.
+
+Though choosing a web host provider may be a good choice as it can be done in an affordable price and come with various hosting solutions, you may also host your own website.

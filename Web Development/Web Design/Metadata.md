@@ -1,0 +1,1 @@
+Metadata can be defined as data about the data.
