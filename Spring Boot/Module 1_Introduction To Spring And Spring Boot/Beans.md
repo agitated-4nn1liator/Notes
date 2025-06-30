@@ -247,10 +247,62 @@ public class IntroductionToSpringBootApplication implements CommandLineRunner {
 - `@PostConstruct`: It is used to mark a method that should be invoked immediately after a bean has been constructed and all of its dependencies have been injected.
 - `@PreDestroy`: It is used to mark a method that should be invoked just before a bean is destroyed by the IoC container. This method is used to perform any necessary cleanup or resource release tasks.
 ## Scope of Beans
+We can use the following Scope annotations at the time of declaring a bean in our program to define the scope of the beans.
+**For example:**
+```java
+@Configuration
+public class AppConfig {
+    @Bean
+    @Scope("singleton") // or @Scope(ConfigurableBeanFactory.SCOPE_SINGLETON)
+    public Person personSingleton() {
+        return new Person();
+    }
+}
+```
 
-| **Scope** | **Declaration**       | **Description**                                                                                                                    |
-| --------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| singleton | `@Scope("singleton")` | Default scope of beans in Spring. Spring creates a single instance of the bean which is shared across the entire spring container. |
-| prototype |                       |                                                                                                                                    |
-| request   |                       |                                                                                                                                    |
-| websocket |                       |                                                                                                                                    |
+**Scope:** `singleton`
+**Declaration:** `@Scope("singleton")`
+- Default scope of beans in Spring. 
+- Spring creates a single instance of the bean which is shared across the entire Spring container (IoC container). 
+- This means all requests for that bean return the same instance, making it suitable for stateless services or shared configurations.
+****
+**Scope:** `prototype`
+**Declaration:** `@Scope("prototype")`
+- A new instance of the bean is created each time it is requested. 
+- Useful for stateful beans or beans that are not thread-safe, such as those holding user-specific data. 
+- Spring does not manage the complete lifecycle of prototype beans, so cleanup is the developer's responsibility.
+****
+**Scope:** `request`
+**Declaration:** `@Scope("request")`
+- A new instance of the bean is created for each HTTP request. 
+- Only valid in web-aware Spring `ApplicationContexts`. 
+- Suitable for beans that need to contain data specific to an individual web request, such as user credentials or request parameters.
+****
+**Scope:** `websocket`
+**Declaration:** `@Scope("websocket")`
+- The bean is scoped to the lifecycle of a WebSocket session. 
+- Only valid in web-aware Spring `ApplicationContexts`. 
+- Used for real-time communication applications, where each WebSocket connection represents a different user session.
+
+> [!Websocket Connection]
+> A `WebSocket` connection is a persistent, bidirectional, full-duplex (data can be exchanged simultaneously in both directions) communication channel established over a single TCP connection, typically between a client (like a web browser) and a server. 
+> Unlike traditional HTTP requests, which are often unidirectional and require new connections for each request, `WebSockets` allow for continuous, two-way data exchange.
+
+****
+**Scope:** `session`
+**Declaration:** `@Scope("session")`
+- A single instance of the bean is created for each HTTP session. 
+- Only valid in web-aware Spring `ApplicationContexts`. 
+- Useful for data that must persist across multiple HTTP requests within the same user session, such as user authentication information or a shopping cart.
+****
+**Scope:** `application`
+**Declaration:** `@Scope("application")` or `@Scope("servletContext")` in some versions
+- The bean is scoped to the lifecycle of a `ServletContext`. 
+- Only valid in web-aware Spring `ApplicationContexts`. 
+- Used when you need to share data across all sessions and requests within a web application, but not across the entire application context like singleton. 
+- Example: application-wide caches or configuration.
+
+**Notes:**
+- **Singleton and prototype** scopes are available in all types of Spring containers.
+- **Request, session, application, and `websocket`** scopes are only available when using a web-aware Spring `ApplicationContext`.
+- **Custom scopes** can also be defined for special requirements.
