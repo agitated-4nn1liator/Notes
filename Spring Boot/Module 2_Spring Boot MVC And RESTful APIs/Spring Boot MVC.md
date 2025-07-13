@@ -4,7 +4,7 @@
 - Spring Boot MVC is also commonly used for building RESTful APIs, where controllers handle requests and return data (often in JSON format) rather than rendering full HTML pages.
 
 **MVC Pattern:**
-- **Model:** Represents the application's data and business logic.
+- **Model:** Represents the application's data and business logic, acting as a container for data that needs to be displayed in the View.
 - **View:** Handles the presentation layer, rendering the model's data to the user (e.g., HTML pages).
 - **Controller:** Manages user input, processes requests, and coordinates interactions between the Model and View.
 # Dispatcher Servlet
@@ -58,12 +58,12 @@ Upon receiving a request, the `DispatcherServelt` performs the following tasks:
 **Annotated Controllers:**
 - Spring MVC provides an annotated-based programming model where `@Controller` and `@RestController` components use annotations to express request mappings, request input, exception handling and more.
 - The `@RestController` is a shorthand for `@Controller` and `@ResponseBody`, meaning all methods in the controller will return JSON/XML directly to the response body.
-## Business Layer
+## Business Layer ([[Service Layer]])
 - It contains the core business logic and application rules.
 - It is implemented using service classes annotated with `@Service`.
 - It enforces business rules, performs validation, and orchestrates operations between the presentation and persistence layers.
 - It ensures that only valid operations are performed.
-## Persistence Layer
+## [[Persistence Layer]]
 - It manages data access and storage logic.
 - It consists of Repository classes annotated with `@Repository`, which interact with the database using JPA (Jakarta Persistence API), JDBC, or other data access technologies.
 - It is responsible for CRUD operations and mapping between database tables and application entities.
@@ -77,38 +77,6 @@ Upon receiving a request, the `DispatcherServelt` performs the following tasks:
 3. The **Business Layer** applies business logic and, if needed, calls the **Persistence Layer** for data access.
 4. The **Persistence Layer** interacts with the **Database Layer** to fetch or update data.
 5. Results flow back up through the layers to the client.
-# Jakarta Persistence API (JPA)
-- It is a JAVA specification that standardizes the way JAVA applications interact with relational databases ([[DBMS - Database Management Systems#1. Relational Database]]).
-- It acts as a bridge between the object-oriented JAVA code and the relational database tables.
-- It enables developers to persist (store), retrieve, update, and delete java objects in the database without writing extensive SQL queries.
-## Key Features And Concepts
-**Object Relational Mapping (ORM)**
-- JPA allows mapping JAVA classes (entities) to database tables using annotations or XML.
-- It makes it easier to work with data as objects in java and storing them as rows in a database.
-
-**Specification, Not Implementation**
-- JPA itself is a set of interfaces and annotations.
-- To actually use JPA, you need an implementation such as Hibernate, `EclipseLink`, or `OpenJPA`.
-
-**`EntityManager`:**
-- It is the core API provided by JPA to manage the lifecycle of entities (JAVA objects mapped to database tables).
-- It handles operations like persisting, retrieving, updating, and deleting objects.
-
-**JPQL (Java Persistence Query Language)**
-- JPA provides its own query language, similar to SQL.
-- However, JPQL operates on JAVA objects and their relationships, not directly on database tables.
-
-**CRUD Operations**
-- JPA simplifies Create, Read, Update, and Delete operations by allowing developers to work with Java objects instead of writing raw SQL queries.
-
-## How JPA Works
-1. **Define Entities:** Annotate Java classes with `@Entity` and other JPA annotations to specify how they map to database tables and columns.
-2. **Configure Persistence:** Use a configuration file (like `persistence.xml`) or Spring Boot properties to define database connection details and the JPA implementation.
-3. **Use `EntityManager`:** Obtain an `EntityManager` to perform database operations on entities.
-4. **Query with JPQL:** Use JPQL or criteria queries to retrieve and manipulate data in an object-oriented way.
-
-![[JPA.png | center]]
-> Hibernate is the JPA provider (implementation of JPA).
 # Request Mappings
 - They are mechanisms in Spring Boot that link incoming HTTP requests to specific handler methods inside the controller classes.
 - You can use `@RequestMapping` annotation to map requests to controller methods.

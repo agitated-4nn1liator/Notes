@@ -49,6 +49,21 @@ Uniform interface imposes 4 architectural constraints:
 **How REST APIs Work?**
 - A client (like a web browser or mobile app) sends a request to a REST API endpoint (a specific URL) using an HTTP method. 
 - The server processes the request, performs the necessary action (such as retrieving or updating data), and sends back a response, often in a format like JSON or XML.
+### REST Endpoints
+- REST endpoint is a specific URL on a server that acts as a point of contact for clients to access resources or functionality provided by a RESTful API.
+- It is essentially an address where the client sends requests to interact with the server's data or services.
+- In a RESTful API, resources, like users, products, or blog posts, are identified by unique URL.
+- Clients interact with these resources using standard HTTP methods like GET, POST, PUT/PATCH, and DELETE.
+
+**Anatomy of an endpoint:**
+A typical REST endpoint URL includes:
+- **Host:** The server's address, such as `api.example.com`.
+- **Path:** The specific resource or action being accessed, such as `/users/123/profile`.
+- **Optional query parameters:** Used for filtering or sorting data, such as `?sort=asc&limit=10`.
+
+**For example;**
+- `https://api.example.com/users` might be the endpoint to retrieve all users.
+- `https://api.example.com/users/123` might be an endpoint to retrieve a specific user with ID `123`.
 ### HTTP Methods
 **GET**
 - Retrieves data from the server.
@@ -202,8 +217,14 @@ Or, the equivalent in Gradle.
 - Client talks to controller using HTTP requests.
 - Controller converts the incoming request into DTO (Data Transfer Objects) and passes it to the service layer It resides in the presentation layer.
 - Service layer (Business layer) interacts with the repository using entities. These are different from the DTO because we do not want to expose the database to clients.
-- Repository (Persistence layer) is where CRUD operations are performed on the actual database.
+- Repository (Persistence layer) is where CRUD operations are performed on the actual database using the entities.
 ![[spring-boot-web-project-structure.png | center]]
+
+> [!Note]
+> Controller can only talk to the service layer using DTO. It can not access the repository or the actual database directly.
+> Service layer can delegate the task to repository which is responsible for CRUD operations to be performed on actual database using the entities. 
+> Additionally, service layer defines the business logic such as validation and authorization.
+
 In a basic Spring Boot Web project, these layers can be defined using different packages. These packages are: `controllers`, `services`, `repositories`, `configs`, and `utils`.
 
 `controllers`
