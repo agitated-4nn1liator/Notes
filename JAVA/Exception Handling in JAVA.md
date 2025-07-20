@@ -7,7 +7,7 @@ In the execution of java programs, whenever an error occurs JAVA will stop and g
 - For example, `ArithmeticException`, `NullPointerException`, and `IOException`.
 ## Checked Exceptions
 - They are exceptions that are checked at the compile time.
-- the java compiler requires that these exceptions are either be caught by a `try-catch` block or declared in the method signature using the `throws` keyword.
+- The java compiler requires that these exceptions are either be caught by a `try-catch` block or declared in the method signature using the `throws` keyword.
 
 **Characteristics of checked exceptions:**
 - *Compile-time checking:* The compiler verifies that checked exceptions are handled during compile time itself.
@@ -17,7 +17,7 @@ In the execution of java programs, whenever an error occurs JAVA will stop and g
 **Examples of checked exceptions:** `IOException`, `SQLException`, `FileNotFoundException`
 ## Unchecked Exceptions
 - These exceptions are not checked / verified at compile time. They occur at runtime.
-- The java compiler does not require them to be explicitly handled.
+- The java compiler does not require them to be explicitly handled in a try-catch block.
 
 **Characteristics of Unchecked Exceptions:**
 - *Runtime Checking:* These exceptions are checked during program execution, which means that they can occur due to programming errors or logical flaws.
@@ -34,7 +34,6 @@ In the execution of java programs, whenever an error occurs JAVA will stop and g
 | **Hierarchy**            | Subclass of `Exception`                                                     | Subclass of `RuntimeException`      |
 | **Handling Requirement** | Must use `try-catch` block or declare with `throws` in the method signature | No mandatory handling required      |
 | **Typical Causes**       | External Factors such as I/O                                                | Programming errors or logical flaws |
-
 ## Keywords For Exception Handling
 - `try`: This block contains code that may generate an exception. If an exception is thrown, it is caught and handled by a respective `catch` block.
 - `catch`: This block contains code to handle the exception thrown by the try block. You can have multiple `catch` blocks to handle different types of exceptions.
@@ -191,3 +190,106 @@ class Example {
 | `TypeNotPresentException`         | Occurs when a type can not be found                                                                          |
 | `IllegalArgumentException`        | Occurs when an illegal argument is passed to a method                                                        |
 | `IllegalStateException`           | Occurs when a method is called at an illegal time                                                            |
+# Creating Our Own Custom Exceptions
+- To perform custom exception handling in java, you create your own exception class.
+- We can create our own custom checked and unchecked exceptions.
+## Custom Checked Exception
+- Checked exceptions are exceptions that needs to be handled explicitly, as they are checked at compile-time.
+
+**Example scenario:**
+```java
+try (Scanner file = new Scanner(new File(fileName))) {
+    if (file.hasNextLine()) return file.nextLine();
+} catch(FileNotFoundException e) {
+    // Logging, etc 
+}
+```
+The above code is a classic example of handling checked exceptions. The code throws a `FileNotFoundException` but the cause of exception is not clear - whether the file doesn't exist of the file name is incorrect/invalid.
+
+**To create a custom exception, we have to extend the `java.lang.Exception` class.**
+For example, let's create an `IncorrectFileNameException`:
+```java
+public class IncorrectFileNameException extends Exception {
+	public IncorrectFileNameException(String errorMessage) {
+		super(errorMessage);
+	}
+}
+```
+**Example usage:**
+```java
+try (Scanner file = new Scanner(new File(fileName))) {
+    if (file.hasNextLine())
+        return file.nextLine();
+} catch (FileNotFoundException e) {
+    if (!isCorrectFileName(fileName)) {
+        throw new IncorrectFileNameException("Incorrect filename : " + fileName );
+    }
+    //...
+}
+```
+### Exception Chaining
+While creating the above custom exception, we are loosing the root cause of the exception. To preserve the root cause, we can pass `java.lang.Throwable` parameter to the constructor.
+```java
+public IncorrectFileNameException(String errorMessage, Throwable err) {
+    super(errorMessage, err);
+}
+```
+Here, `Throwable` servers as the cause of the custom exception, allowing you to associate your custom exception with an underlying exception that triggered it.
+
+**Purpose And Benefits:**
+- *Preserves original error information:* When your custom exception wraps another exception (such as an `IOException` or `FileNotFoundException`), the underlying cause is passed as `err`. This maintains the full stack trace and context for debugging.
+- *Improves error diagnosis:* By chaining the cause, anyone handling your custom exception can retrieve the root cause via methods like `getCause()`, making it easier to pinpoint what actually went wrong in the deeper layers of your application.
+
+**Example usage of exception chaining:**
+```java
+try (Scanner file = new Scanner(new File(fileName))) {
+    if (file.hasNextLine()) {
+        return file.nextLine();
+    }
+} catch (FileNotFoundException err) {
+    if (!isCorrectFileName(fileName)) {
+        throw new IncorrectFileNameException(
+          "Incorrect filename : " + fileName , err);
+    }
+    // ...
+}
+```
+## Custom Unchecked Exception
+Let's say in the above example, we need a custom exception if the file name doesn't contain any extension.
+In this case, we'll need an unchecked exception as it can only be detected at runtime.
+
+**To create a custom unchecked exception, we need to extend the `java.lang.RuntimeException` class.**
+
+**For example;**
+```java
+public class IncorrectFileExtensionException 
+  extends RuntimeException {
+    public IncorrectFileExtensionException(String errorMessage, Throwable err) {
+        super(errorMessage, err);
+    }
+}
+```
+To use the custom unchecked exception:
+```java
+try (Scanner file = new Scanner(new File(fileName))) {
+    if (file.hasNextLine()) {
+        return file.nextLine();
+    } else {
+        throw new IllegalArgumentException("Non readable file");
+    }
+} catch (FileNotFoundException err) {
+    if (!isCorrectFileName(fileName)) {
+        throw new IncorrectFileNameException(
+          "Incorrect filename : " + fileName , err);
+    }
+    
+    //...
+} catch(IllegalArgumentException err) {
+    if(!containsExtension(fileName)) {
+        throw new IncorrectFileExtensionException(
+          "Filename does not contain extension : " + fileName, err);
+    }
+    
+    //...
+}
+```

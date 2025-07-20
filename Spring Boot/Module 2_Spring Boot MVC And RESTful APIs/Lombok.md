@@ -89,3 +89,73 @@ public Person() {}
 |`@Slf4j`|Generates a `private static final Logger log = LoggerFactory.getLogger(...)` field. Useful for logging.|
 |`@Cleanup`|Automatically closes resources (like streams) when they go out of scope.|
 |`@SneakyThrows`|Allows you to throw checked exceptions without explicitly declaring them. Use cautiously.|
+## Descriptions Of Other Useful Lombok Annotations
+### `@Data`
+It is convenience annotation that combines several annotations in one. It automatically generates:
+- `Getter` for all fields.
+- `@Setter` for all non-final fields.
+- `@ToString`
+- `@EqualAndHashCode`
+- A constructor for all final fields.
+- `@RequiredArgsConstructor`
+
+**For example;**
+```java
+import lombok.Data;
+
+@Data
+public class User {
+    private String name;
+    private int age;
+}
+```
+
+**Equivalent code:**
+```java
+public class User {
+    private String name;
+    private int age;
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public int getAge() { return age; }
+    public void setAge(int age) { this.age = age; }
+
+    @Override
+    public String toString() { return "User(name=" + name + ", age=" + age + ")"; }
+
+    @Override
+    public boolean equals(Object o) { /* equality logic */ }
+
+    @Override
+    public int hashCode() { /* hashing logic */ }
+}
+```
+### `@Builder`
+- It provides the Builder pattern implementation - a flexible way to construct objects, especially when they have many fields or optional parameters.
+- This avoids the need to write complex constructors or setter chains manually.
+
+**For example;**
+```java
+import lombok.Builder;
+
+@Builder
+public class User {
+    private String name;
+    private int age;
+}
+```
+
+**Usage:**
+```java
+User user = User.builder()
+                .name("Alice")
+                .age(30)
+                .build();
+```
+
+> [!Note]
+> - If you use `@Builder` with final fields, make sure they're set through the builder.
+> - Lombok-generated methods won't show up in your source code but will appear in compiled `.class` files.
+

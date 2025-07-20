@@ -1,6 +1,9 @@
 - Java reflection API provides classes and interfaces in `java.lang.reflect` package that allow java programs to examine and manipulate java classes, interfaces, fields and methods at runtime.
 - It enables introspection and modification of an application's structure and behavior during execution.
 
+> Java Reflection is a powerful feature in Java that enables a program to inspect and manipulate its own structure and behavior at runtime. 
+> This means you can dynamically examine and interact with classes, interfaces, fields, and methods during program execution, rather than only at compile time.
+
 **Key Features of Reflection API:**
 - **Inspecting classes and objects:** Information about classes (such as name, modifiers, `superclass`, interfaces, etc.) and their members can be obtained at runtime.
 - **Accessing fields and methods:** Reflection allows you to read and modify fields, and to invoke methods, regardless of their access modifiers.

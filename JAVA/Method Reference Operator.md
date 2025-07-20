@@ -11,7 +11,7 @@
 
 **For example:**
 ```java
-import java.util.function.*;;
+import java.util.function.*;
 
 public class functionAsAVariable {
   public static void main(String[] args) {
