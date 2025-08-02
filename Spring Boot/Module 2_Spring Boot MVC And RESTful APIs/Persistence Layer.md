@@ -152,6 +152,38 @@ To add the Spring Boot Data JPA dependency, include the following code in the co
 - Class-level annotation
 - Must define a primary key using `@Id` annotation.
 - Automatic table mapping
+### `@Id`
+- It is used to mark a field in the entity as the primary key.
+- Every JPA entity must have a primary key (required by the JPA specification).
+- The field or property marked with `@Id` must have a **unique** and **non-null** value.
+- It can be used in combination with `@GeneratedValue` for auto-generated primary keys.
+### `@GeneratedValue`
+**Auto-incrementing values:**
+In order to auto-increment the value every time a new row is inserted in the table, we can define the property that needs to be auto-incremented with the `@GeneratedValue` annotation.
+The annotation will take a `strategy` attribute with the following values:
+- `@GeneratedValue(strategy = GenerationType.SEQUENCE)` - for `PostgreSQL`
+- `@GeneratedValue(strategy = GenerationType.IDENTITY)` - for `MySQL`
+- `@GeneratedValue(strategy = GenerationType.AUTO)` - Automatically chooses between `SEQUENCE` AND `IDENTITY`.
+
+**Example of an entity:**
+```java
+@Entity
+public class Author {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(nullable = false)
+    private String name;
+
+    @OneToMany(mappedBy = "author", cascade = CascadeType.ALL)
+    private List<Book> books;
+}
+```
+- `@Entity` marks the class as a JPA entity.
+- `@Id` identifies the primary key field.
+- `@Column` customizes column mapping.
+- Relationships like `@OneToMany`, `@ManyToOne`, and `@ManyToMany` define how entities relate to each other in the database.
 ## `@Table`
 - It is used to customize the mapping between a Java entity class and a database table.
 - It is used alongside the `@Entity` and provides more control over the table name and its properties.
@@ -199,38 +231,6 @@ public class User {
 In this example:
 - The entity is mapped to the `public.users` table.
 - The `email` field must be unique in the table.
-## `@Id`
-- It is used to mark a field in the entity as the primary key.
-- Every JPA entity must have a primary key (required by the JPA specification).
-- The field or property marked with `@Id` must have a **unique** and **non-null** value.
-- It can be used in combination with `@GeneratedValue` for auto-generated primary keys.
-## `@GeneratedValue`
-**Auto-incrementing values:**
-In order to auto-increment the value every time a new row is inserted in the table, we can define the property that needs to be auto-incremented with the `@GeneratedValue` annotation.
-The annotation will take a `strategy` attribute with the following values:
-- `@GeneratedValue(strategy = GenerationType.SEQUENCE)` - for `PostgreSQL`
-- `@GeneratedValue(strategy = GenerationType.IDENTITY)` - for `MySQL`
-- `@GeneratedValue(strategy = GenerationType.AUTO)` - Automatically chooses between `SEQUENCE` AND `IDENTITY`.
-
-**Example of an entity:**
-```java
-@Entity
-public class Author {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
-    @Column(nullable = false)
-    private String name;
-
-    @OneToMany(mappedBy = "author", cascade = CascadeType.ALL)
-    private List<Book> books;
-}
-```
-- `@Entity` marks the class as a JPA entity.
-- `@Id` identifies the primary key field.
-- `@Column` customizes column mapping.
-- Relationships like `@OneToMany`, `@ManyToOne`, and `@ManyToMany` define how entities relate to each other in the database.
 ## Entities Vs Models
 ### Entities
 **Purpose:**

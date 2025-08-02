@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8557f9919c79a805",
+        "id": "c4bd68d9bde40ba5",
         "type": "tabs",
         "children": [
           {
-            "id": "be4c3aea3f88e3ed",
+            "id": "96f0dda6fae582a7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVA/Streams API.md",
+                "file": "APIs/API.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Streams API"
+              "title": "API"
             }
           }
         ]
@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "87f2d02151a668ca",
@@ -94,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Git/Rewriting History.md",
+                "file": "Development Tools/cURL/cURL.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Rewriting History"
+              "title": "Backlinks for cURL"
             }
           },
           {
@@ -113,12 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Git/Rewriting History.md",
+                "file": "Development Tools/cURL/cURL.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Rewriting History"
+              "title": "Outgoing links from cURL"
             }
           },
           {
@@ -146,7 +147,8 @@
               "title": "Outline of CSS"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -164,53 +166,53 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "be4c3aea3f88e3ed",
+  "active": "96f0dda6fae582a7",
   "lastOpenFiles": [
-    "JAVA/Functional Interface.md",
-    "JAVA/Method Reference Operator.md",
-    "JAVA/Lambda Expressions in JAVA.md",
-    "JAVA/Streams API.md",
-    "JAVA/Anonymous Classes.md",
-    "JAVA/Object Oriented Programming in JAVA.md",
-    "C Sharp Programming/C Sharp Programming.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Transforming API Response.md",
-    "JAVA/Keywords - Java.md",
-    "JAVA/JAVA Basics.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Lombok.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Exception Handling in Spring Boot.md",
-    "JAVA/Exception Handling in JAVA.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
-    "JAVA/Annotations In JAVA.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot WEB.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot MVC.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Service Layer.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Response Entity Class.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Annotations - WEB.md",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Spring Annotations.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Reflection API.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Partial Updates (PATCH).md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Model Mapper.md",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Packaging Formats.md",
+    "Web Terminologies/Web Standards.md",
+    "Web Terminologies/How The Web Works.md",
+    "Development Tools/cURL/cURL.md",
+    "Development Tools/jq/jq.md",
+    "Web Terminologies/Caching In Web.md",
+    "Development Tools/jq",
+    "Development Tools",
+    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Spring Framework.md",
+    "Development Tools/cURL/everything-curl.pdf",
+    "APIs/RESTful APIs.md",
+    "Development Tools/cURL",
+    "APIs/API.md",
+    "APIs/Learning Resources.md",
+    "Web Terminologies/DNS.md",
+    "Web Terminologies/CDN.md",
+    "Web Terminologies",
+    "Software Development/Proxy Design Pattern.md",
     "Software Development/Software Design Patterns.md",
-    "Software Development",
-    "Spring Boot/Image Assets/Module 2/ORM.png",
-    "Spring Boot/Image Assets/Module 2/ORM.png.crdownload",
-    "Spring Boot/Image Assets/Module 2/spring-mvc-flow.png",
-    "Spring Boot/Image Assets/Module 2/Screenshot 2025-06-28 182154.png",
-    "DBMS/Image Assets/DFD_Assets/components_dfd.png",
-    "DBMS/Image Assets/DFD_Assets/Screenshot 2025-06-27 115725.png",
-    "DBMS/Image Assets/DFD_Assets/physical_dfd.png",
-    "DBMS/Image Assets/DFD_Assets/Screenshot 2025-06-27 115527.png",
-    "DBMS/Image Assets/DFD_Assets/logical_dfd.png",
-    "DBMS/Image Assets/DFD_Assets/Screenshot 2025-06-27 115252.png",
-    "DBMS/Image Assets/DFD_Assets/basic_dfd.png",
-    "DBMS/Image Assets/DFD_Assets",
-    "DBMS/Image Assets/DFD_assest",
-    "DBMS/Image Assets/New folder",
-    "Spring Boot/Image Assets/Module 2",
-    "Spring Boot/Image Assets/New folder",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs",
-    "Spring Boot/Image Assets/Module 1",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot"
+    "Programming Concepts/Dependency Injection.md",
+    "APIs/Image Assets/How_The_Web_Works_Assets/clients-and-servers.png",
+    "APIs/Image Assets/How_The_Web_Works_Assets/Screenshot 2025-07-29 091935.png",
+    "APIs/Image Assets/How_The_Web_Works_Assets",
+    "APIs/Image Assets/New folder",
+    "APIs/Image Assets",
+    "APIs/New folder",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
+    "Spring Boot/Image Assets/Module 3/spring-data-jpa-repositories.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 125326.png",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate And JPA.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Entity Annotations.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Persistence Layer.md",
+    "Git/Branching.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot MVC.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/H2 Database.md",
+    "Spring Boot/Image Assets/Module 3/hibernate_framework.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104814.png",
+    "Spring Boot/Image Assets/Module 3/hibernate_orm_mapping.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104357.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104217.png",
+    "Spring Boot/Image Assets/Module 3",
+    "DBMS/SQL.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Annotations - WEB.md",
+    "APIs/RPC APIs.md",
+    "APIs/SOAP APIs.md",
+    "Untitled.md",
+    "Spring Boot/Image Assets/Module 2/ORM.png"
   ]
 }

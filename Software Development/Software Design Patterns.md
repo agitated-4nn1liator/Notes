@@ -20,7 +20,7 @@
 - **Decorator:** Adds behavior to objects dynamically without altering their structure.
 - **Adapter:** Bridges the gap between incompatible objects.
 - **Facade:** Hides the complexity of a subsystem by providing a unified interface.
-- **Proxy:** Represents another object to control access to it.
+- **[[Proxy Design Pattern]]:** Represents another object to control access to it.
 - **Composite:** Allows treating individual objects and composition of objects uniformly.
 - **Bridge:** Separates abstraction from implementation so they can vary independently.
 - **Flyweight:** Reduces memory use by sharing common parts of the object.
