@@ -1,0 +1,3 @@
+- It is a command line utility for searching plain-text datasets for lines that match a regular expression in Linux and all UNIX systems. (Refer [[Input Validation#Regular Expressions And Pattern Matching]])
+- Its name comes from the `ed` command `g/re/p` representing global regular expression search and print.
+- 

@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "96f0dda6fae582a7",
+            "id": "c145b16e095b78bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "APIs/API.md",
+                "file": "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "API"
+              "title": "Projection In Spring Data JPA"
             }
           }
         ]
@@ -54,7 +54,7 @@
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": true,
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
                 "extraContext": false,
@@ -95,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Development Tools/cURL/cURL.md",
+                "file": "Programming Concepts/UNIX Commands/grep.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for cURL"
+              "title": "Backlinks for grep"
             }
           },
           {
@@ -147,8 +147,7 @@
               "title": "Outline of CSS"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -166,53 +165,52 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "96f0dda6fae582a7",
+  "active": "c145b16e095b78bd",
   "lastOpenFiles": [
-    "Web Terminologies/Web Standards.md",
-    "Web Terminologies/How The Web Works.md",
-    "Development Tools/cURL/cURL.md",
-    "Development Tools/jq/jq.md",
-    "Web Terminologies/Caching In Web.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Entity Lifecycle.md",
+    "Spring Boot/Image Assets/Module 3/persistence-context.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 114312.png",
+    "Spring Boot/Image Assets/Module 3/hibernate-entity-lifecycle.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 113144.png",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate And JPA.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Annotations.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Local And Production Database.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Sorting And Pagination.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
+    "Spring Boot/Image Assets/Module 3/spring-data-jpa.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 112843.png",
+    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Dependency Injection.md",
+    "Git/Git Commands CheatSheet.pdf",
+    "Git/Git - Basics.md",
+    "Git/Branching.md",
+    "Git/Rewriting History.md",
+    "DBMS/DBMS - Database Management Systems.md",
+    "DBMS/Database Index.md",
+    "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
+    "Spring Boot/Image Assets/Module 3/custom-query-methods.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-05 114108.png",
+    "Software Development/Software Design/Software Design Patterns - Overview.md",
+    "Software Development/Software Design/Proxy Design Pattern.md",
+    "Software Development/Software Design",
+    "Spring Boot/Image Assets/Module 3/hibernate-architecture.png",
+    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-04 120537.png",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Persistence Layer.md",
+    "Git/Browsing History.md",
+    "APIs/API.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot WEB.md",
+    "APIs/RESTful APIs.md",
+    "Programming Concepts/UNIX Commands/grep.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
+    "Programming Concepts/Windows CMD Commands.md",
+    "Programming Concepts/Unit Testing.md",
+    "Programming Concepts/UNIX Commands",
     "Development Tools/jq",
     "Development Tools",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Spring Framework.md",
     "Development Tools/cURL/everything-curl.pdf",
-    "APIs/RESTful APIs.md",
     "Development Tools/cURL",
-    "APIs/API.md",
-    "APIs/Learning Resources.md",
-    "Web Terminologies/DNS.md",
-    "Web Terminologies/CDN.md",
     "Web Terminologies",
-    "Software Development/Proxy Design Pattern.md",
-    "Software Development/Software Design Patterns.md",
-    "Programming Concepts/Dependency Injection.md",
-    "APIs/Image Assets/How_The_Web_Works_Assets/clients-and-servers.png",
-    "APIs/Image Assets/How_The_Web_Works_Assets/Screenshot 2025-07-29 091935.png",
     "APIs/Image Assets/How_The_Web_Works_Assets",
-    "APIs/Image Assets/New folder",
-    "APIs/Image Assets",
-    "APIs/New folder",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
-    "Spring Boot/Image Assets/Module 3/spring-data-jpa-repositories.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 125326.png",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate And JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Entity Annotations.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Persistence Layer.md",
-    "Git/Branching.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot MVC.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/H2 Database.md",
-    "Spring Boot/Image Assets/Module 3/hibernate_framework.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104814.png",
-    "Spring Boot/Image Assets/Module 3/hibernate_orm_mapping.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104357.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-07-25 104217.png",
-    "Spring Boot/Image Assets/Module 3",
-    "DBMS/SQL.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Annotations - WEB.md",
-    "APIs/RPC APIs.md",
-    "APIs/SOAP APIs.md",
-    "Untitled.md",
-    "Spring Boot/Image Assets/Module 2/ORM.png"
+    "APIs/Image Assets/New folder"
   ]
 }

@@ -341,7 +341,7 @@ These operators are divided in two sections. Binary operators and Unary operator
 - It improves performance and prevents potential errors, especially when the second operand involves a method call or operation that could fail.
 ## Bitwise Operators
 - These operators are used to perform operations on the individual bits of integer data types.
-- They allow you to manipulate the binary representation of the numbers at the bit level. (Refer to [[Bitmask And Binary Representation]])
+- They allow you to manipulate the binary representation of the numbers at the bit level. (Refer to [[Bitmask And Binary Representation (Bit Manipulation)]])
 
 **Types of Bitwise operators:**
 1. **Bitwise AND(`&`):** 

@@ -84,7 +84,7 @@ public class MessageService {
 ```
 Here, Spring will inject the value of `app.message` from `application.properties` into the message field.
 ****
-**2. Using @ConfigurationProperties:**
+**2. Using `@ConfigurationProperties`:**
 - For grouping and binding related properties, use the `@ConfigurationProperties` annotation. 
 - This is ideal for injecting a set of properties into a bean.
 
