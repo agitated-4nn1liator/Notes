@@ -121,7 +121,7 @@ public class MyComponent {
 	}
 }
 ```
-## `SpringBootApplication`
+## `@SpringBootApplication`
 - This annotation is used to define the starting point of the `SpringBoot` application.
 - One `SpringBoot` application should only have a single `@SpringBootApplication` annotation in it.
 - This annotation inherits from the Component annotation. This implies that the `SpringBootApplication` is itself a component and that the main class is managed as a bean.
@@ -312,3 +312,78 @@ public MyService myService(DataSource dataSource, CacheManager cacheManager) {
     return new MyService(dataSource, cacheManager);
 }
 ```
+## `@SpringBootTest`
+- It is used in Spring Boot testing to initialize the entire application context for integration tests.
+- It enables you to run tests with the full Spring Boot environment, including all beans, configurations, and dependencies, simulating the real application runtime.
+
+**Purpose:**
+- **Starts the full application context** by loading all Spring beans, configurations, and environment settings as if the application were running normally.
+- Supports **integration testing** across the layers such as controllers, services, and repositories together.
+- Allows customization of the application context by specifying classes, properties, environment variables, and arguments.
+- Can simulate different **web environments**, including starting a real or mock web server on a defined or random port.
+- Provides **`TestRestTemplate`** or **`WebTestClient`** support for testing web layers if a full servlet environment is started.
+
+**Usage Example:** The annotation is used before a test class to have Spring Boot initialize the context for the test.
+```java
+@SpringBootTest
+public class MyServiceIntegrationTest {
+
+    @Autowired
+    private MyService myService;
+
+    @Test
+    public void testServiceMethod() {
+        // your test code
+    }
+}
+```
+**Important Attributes of `@SpringBootTest`:**
+
+| **Attribute**    | **Description**                                                                                                                                       | **Default Value**                 |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| `classes`        | Specifies which configuration classes to use for loading the context, if none, searches automatically.                                                | Empty, auto-detects               |
+| `webEnvironment` | Defines the web environment type to create - no web environment, mock servlet environment, or real servlet environment with a random or defined port. | `MOCK` (mock servlet environment) |
+| `properties`     | In-line properties to add or override in the Spring Environment during the test.                                                                      | Empty Array                       |
+| `args`           | Application arguments to pass when starting the context.                                                                                              | Empty array                       |
+| `useMainMethod`  | How the main method of the `SpringBootConfiguration` class is used to start the application.                                                          | `NEVER`                           |
+**Web Environment Options:**
+- `MOCK`: It is the default value which loads the mock servlet environment. No actual server is started.
+- `RANDOM_PORT`: Starts the server on a random available port.
+- `DEFINED_PORT`: Starts the server on the port defined in properties.
+- `NONE`: No web environment is started.
+## `@Test`
+- `@Test` annotation is part of `JUnit`, the most widely used testing framework in java.
+- This annotation marks a method as a test method, signaling to the `JUnit` that the method should be used as a test case.
+- It identifies `public void` methods with no arguments that contain test codes.
+
+**For example:**
+```java
+@Test
+public void exampleTest() {
+    // test code here
+}
+```
+
+**Features and Optional Attributes (`JUnit4`):**
+- `timeout`: Specifies a timeout in milliseconds. If the test runs longer than the specified limit, it fails.
+**For example:**
+```java
+@Test(timeout = 1000)
+public void testTimeout() {
+	// test code
+}
+```
+
+- `expected`: Specifies an exception class that the test method is expected to throw. If the method throws this exception, the test passes, otherwise, it fails.
+**For example:**
+```java
+@Test(expected = IllegalArgumentException.class)
+pulic void testException() {
+	// test code
+}
+```
+
+**In `JUit5`:**
+- In `JUnit5`, the `@Test` does not include parameters like `timeout` and `expected`.
+- Instead, it uses other constructs, such as Assertions and Extensions, to handle timeouts and expected exceptions.
+

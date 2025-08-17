@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
+                "file": "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Projection In Spring Data JPA"
+              "title": "Input Validation"
             }
           }
         ]
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "87f2d02151a668ca",
@@ -167,17 +166,25 @@
   },
   "active": "c145b16e095b78bd",
   "lastOpenFiles": [
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate And JPA.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Annotations.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Exception Handling in Spring Boot.md",
+    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Annotations - WEB.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
+    "APIs/POSTMAN.md",
+    "DBMS/DBMS - Database Management Systems.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
+    "APIs/POSTMAN",
+    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Spring Annotations.md",
+    "JAVA/Enum Types.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Sorting And Pagination.md",
+    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Local And Production Database.md",
     "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Entity Lifecycle.md",
     "Spring Boot/Image Assets/Module 3/persistence-context.png",
     "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 114312.png",
     "Spring Boot/Image Assets/Module 3/hibernate-entity-lifecycle.png",
     "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 113144.png",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate And JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Annotations.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Local And Production Database.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Sorting And Pagination.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
     "Spring Boot/Image Assets/Module 3/spring-data-jpa.png",
     "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-12 112843.png",
     "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Dependency Injection.md",
@@ -185,7 +192,6 @@
     "Git/Git - Basics.md",
     "Git/Branching.md",
     "Git/Rewriting History.md",
-    "DBMS/DBMS - Database Management Systems.md",
     "DBMS/Database Index.md",
     "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
     "Spring Boot/Image Assets/Module 3/custom-query-methods.png",
@@ -199,18 +205,12 @@
     "Git/Browsing History.md",
     "APIs/API.md",
     "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Spring Boot WEB.md",
-    "APIs/RESTful APIs.md",
-    "Programming Concepts/UNIX Commands/grep.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
-    "Programming Concepts/Windows CMD Commands.md",
-    "Programming Concepts/Unit Testing.md",
     "Programming Concepts/UNIX Commands",
     "Development Tools/jq",
     "Development Tools",
     "Development Tools/cURL/everything-curl.pdf",
     "Development Tools/cURL",
     "Web Terminologies",
-    "APIs/Image Assets/How_The_Web_Works_Assets",
-    "APIs/Image Assets/New folder"
+    "APIs/Image Assets/How_The_Web_Works_Assets"
   ]
 }

@@ -258,6 +258,28 @@ spring.datasource.password=sahil123
 - `localhost:3306` is the hostname or IP address where the MySQL server is running and 3306 is the port number on which MySQL listens (default MySQL port).
 - `/test` is the name of the database/schema to which you are trying to connect.
 - `?useSSL=false` disables the SSL connection. It is often set to false in local dev to avoid SSL configuration errors (Secure Sockets Layer, a security protocol that encrypts the transferred data between client and server).
+## Environment Variables
+We don't want to share the critical details such as the password or username of the database, so we can use an `.env` file to store the variables for the application.
+In the `.gitignore` file, we can include the `.env` file such that it doesn't get committed to the repository and will remain available locally only.
+To define variables in the `.env` file, we can use the following syntax:
+```text
+DB_USERNAME=root  
+DB_PASSWORD=sahil123  
+DB_URL=jdbc:mysql://localhost:3306/test?useSSL=false
+```
+
+After defining the variables, we have to import them in `application.properties`.
+```text
+# application.properties
+spring.config.import=optional:file:.env[.properties]
+```
+
+Now, when we wish to use these variables in our application, we can refer to them using the following syntax:
+```text
+spring.datasource.url=${DB_URL}
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+```
 # Initializing the Database with a custom SQL file
 To initialize the database with custom SQL command at startup, we can define our own SQL commands in a file, for e.g., `data.sql`, and place it under the resources directory.
 

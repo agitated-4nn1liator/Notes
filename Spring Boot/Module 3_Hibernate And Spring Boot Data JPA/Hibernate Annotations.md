@@ -127,8 +127,7 @@ private LocalDateTime createdAt;
 @UpdateTimestamp
 private LocalDateTime updatedAt;
 ```
-# Other Hibernate Annotations
-## `@Transient`
+# `@Transient`
 - This tells hibernate to ignore the field (not persisted).
 
 **For example:**
@@ -138,7 +137,7 @@ private int tempDate;
 ```
 
 > Hibernate also provides annotations to define relationships like One-to-One, One-To-Many, Many-To-One, Many-To-Many. (See [[Hibernate And JPA#Relationships In Hibernate]])
-## `@Lob`
+# `@Lob`
 - This makes a field as a large object (e.g., `Clob` or `Blob`).
 
 **For example:**
@@ -146,7 +145,7 @@ private int tempDate;
 @Lob
 private String description;
 ```
-## `@Temporal`
+# `@Temporal`
 - It specifies how date/time should be stored (`DATE`, `TIME`, `TIMESTAMP`).
 
 **For example:**
@@ -158,11 +157,32 @@ import java.util.Date;
 @Temporal(TemporalType.TIMESTAMP)
 private Date createdAt;
 ```
-## `@Enumerated`
-- Stores `enums` as strings or ordinals.
+# `@Enumerated`
+- Stores `enums` as strings or ordinals. (See [[Enum Types]])
+- It specifies how `enum` values are mapped to the database.
+- By default, JPA does not know how to persist `enum` types. Therefore, this annotation is used to guide the framework on how to store these types.
+
+**Parameters of `@Enumerated`:**
+The annotation takes a single parameter, `value`, which is of type `EnumTye`. The `EnumType` `enum` has 2 constants:
+
+| **Parameter Value** | **Description**                                                                        |
+| ------------------- | -------------------------------------------------------------------------------------- |
+| `EnumType.STRING`   | Stores the `enum` constant name as a String in the database.                           |
+| `EnumType.ORDINAL`  | Stores the ordinal (int value) of the `enum` constant based on the `enum` declaration. |
 
 **For example:**
 ```java
-@Enumerated(EnumType.STRING)
-private String status;
+@Enumerated(value = EnumType.STRING)
+private Status status;
 ```
+Here, `Status` is an `enum` which stores some constants.
+In this example, since the annotation takes only a single parameter, we can also omit the name of the parameter. **For example:**
+```java
+@Enumerated(EnumType.STRING)
+private Status status;
+```
+
+**Recommendation:**
+- **`EnumType.STRING`** is preferred for most cases because it's more readable and is not affected by changes in the order of the `enum` constants.
+- **`EnumType.ORDINAL`** can save storage but is fragile—changing the order or adding new `enums` can corrupt existing data.
+
