@@ -1,4 +1,6 @@
-- It is a tool that allows us to easily work with APIs.
+[Source Course](https://www.youtube.com/watch?v=VywxIQ2ZXw4)
+
+- Postman is a tool that allows us to easily work with APIs.
 - It is used to build the HTTP requests that we send to the server running the API.
 - Work in postman is organized in workspaces.
 
@@ -33,4 +35,26 @@
 # Testing And Automation With Postman
 - We can write custom test scripts in the Scripts tab of the HTTP requests.
 - These scripts are written in JavaScript and test use the `pm.test()` function.
-- 
+- Tests are executed ONLY after the response has arrived from the API.
+## `Chai.js`
+- Postman uses an assertion library called `Chai.js`.
+- It is a popular assertion library (libraries used for testing) for JavaScript used in testing to verify that code behaves as expected.
+- It is compatible with various JavaScript testing frameworks, including Mocha and Jasmine, and can be used in both `Node.js` environments and web browsers.
+## Examples
+- To check if the response has a specific status code, we can use:
+```js
+// Verify the status code is 200
+pm.test("Status code is OK", function () {
+    pm.expect(pm.response.code).to.equal(200);
+});
+```
+- To check if the response body has some property set to a particular vale, we can use:
+```js
+// Verify the response body has property(status) set to value(OK)
+
+pm.test("Response status is OK", function () {
+    const response = pm.response.json();
+    console.log(response['status'])
+    pm.expect(response.status).to.equal("OK");
+});
+```

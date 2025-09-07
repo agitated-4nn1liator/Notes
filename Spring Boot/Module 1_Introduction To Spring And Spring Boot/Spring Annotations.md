@@ -386,4 +386,3 @@ pulic void testException() {
 **In `JUit5`:**
 - In `JUnit5`, the `@Test` does not include parameters like `timeout` and `expected`.
 - Instead, it uses other constructs, such as Assertions and Extensions, to handle timeouts and expected exceptions.
-

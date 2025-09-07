@@ -43,90 +43,6 @@ To use Hibernate, include the following dependency in the `pom.xml` file.
 
 </dependencies>
 ```
-## Relationships In Hibernate
-Hibernate supports various types of relationships: One-to-One, One-to-Many, Many-to-One, and Many-to-Many.
-### One-To-One Relationship
-- Means: Each entity instance is associated with exactly one instance of another entity. For example, each `Student` has one `EducationDetail`.
-- Annotation: `@OneToOne`
-- Usage: Add `@OneToOne` on the reference field. The owning side typically uses `@JoinColumn` to define the foreign key. If bidirectional, the non-owning side uses `mappedBy`.
-
-**Example:**
-```java
-@Entity
-public class Student {
-    @Id @GeneratedValue private long id;
-    @OneToOne(mappedBy = "student")
-    private Education education;
-}
-
-@Entity
-public class Education {
-    @Id @GeneratedValue private long id;
-    @OneToOne
-    @JoinColumn(name = "student_id")
-    private Student student;
-}
-```
-
-> The owner of the foreign key column (here, Education) uses `@JoinColumn`.
-### One-To-Many Relationship
-- Means: One entity instance is related to many instances of another entity. For example, one Department has many Employees.
-- Annotation: `@OneToMany`
-- Usage: Placed on the collection (like List) on the "one" side, with `mappedBy` to indicate the relationship owner.
-
-**For example:**
-```java
-@Entity
-public class Department {
-    @Id @GeneratedValue private long id;
-    @OneToMany(mappedBy = "department")
-    private List<Employee> empList;
-}
-```
-
- > The "many" side (Employee) typically holds the foreign key and uses `@ManyToOne` (see below).
-### Many-To-One Relationship
-- Means: Many instances relate to a single instance of another entity, e.g., many Employees are in one Department.
-- Annotation: `@ManyToOne`
-- Usage: On the "many" side, typically referencing the "one" entity.
-
-**For example:**
-```java
-@Entity
-public class Employee {
-    @Id @GeneratedValue private long id;
-    @ManyToOne
-    private Department department;
-}
-```
-
-> In practice, `@ManyToOne` is the owner, and the foreign key is in the Employee table.
-### Many-To-Many Relationship
-- Means: Many of one entity can relate to many of another. For example, students and courses: each student can take many courses, each course can have many students.
-- Annotation: `@ManyToMany`
-- Usage: Placed on a collection in both entities. Join Table is used to link them.
-
-**For example:**
-```java
-@Entity
-public class Student {
-    @Id @GeneratedValue private long id;
-    @ManyToMany
-    @JoinTable(
-      name = "student_course",
-      joinColumns = @JoinColumn(name = "student_id"),
-      inverseJoinColumns = @JoinColumn(name = "course_id")
-    )
-    private List<Course> courses;
-}
-
-@Entity
-public class Course {
-    @Id @GeneratedValue private long id;
-    @ManyToMany(mappedBy = "courses")
-    private List<Student> students;
-}
-```
 # Data Access Object (DAO)
 Also See [[Data Access Object (DAO) Design Pattern]]
 - The Data Access Object (DAO) is basically an object or an interface that provides access to the underlying database or any other persistence storage.
@@ -175,45 +91,6 @@ interface EmployeeDAO {
     boolean deleteEmployee(Employee employee);
 }
 ```
-# Java Persistence API (JPA)
-- JPA is a specification for object-relational mapping (ORM) in java.
-- It defines a set of interfaces and annotations for mapping Java objects to database tables and vice versa.
-- JPA itself is just a set of guidelines and does not provide any implementations.
-- The implementation of JPA is provided by ORM frameworks such as Hibernate, `EclipseLink`, and `OpenJPA`.
-- JPA provides an standard for ORM in java applications, ensuring that developers can switch between JPA providers without changing the code.
-- Hibernate is a one such JPA implementation and a powerful framework on its own.
-- It offers additional features and optimizations beyond the JPA specification, making it a popular choice for ORM in Java applications.
-## Key Features Of JPA
-- **Entity Management:** Defines how entities (Java objects) are persisted to the database.
-- **Query Language:** Provides JPQL (Java Persistence Query Language) for querying entities.
-- **Transactions:** Manages transactions, making it easier to handle database operations within a transactional context.
-- **Entity Relationships:** Supports defining relationships between entities (e.g., One-to-One, One-to-Many, Many-to-One, Many-to-Many).
-## Key Differences Between JPA, Hibernate And `EclipseLink`
-**JPA:**
-- It is a **specification** or standard defined by Java EE (now Jakarta EE) which defines how Java objects should be persisted to relational databases.
-- JPA provides a set of interfaces and annotations such as `@Entity`, `@OneToMany`, `EntityManager`, etc., which define the contract for persistence behavior.
-- JPA itself does **not provide an implementation**; it only defines the API and guidelines. Developers use a JPA provider/implementation to actually handle persistence based on this specification.
-
-**Hibernate:**
-- Hibernate is a **popular JPA implementation**—a fully featured ORM (Object-Relational Mapping) framework built by Red Hat.
-- It implements JPA interfaces and adds extra features beyond the JPA spec, like its own additional annotations, caching strategies, and query language extensions.
-- Hibernate is known for its maturity, large community, extensive documentation, and performance optimizations. It also supports legacy configurations and non-JPA features.
-- It abstracts database interactions and converts Java classes into database tables with a wide array of mapping capabilities.
-
-**`EclipseLink:`**
-- `EclipseLink` is the **reference implementation of the JPA specification** provided by the Eclipse Foundation.
-- It implements the JPA standard fully and also offers proprietary extensions, such as support for XML/JSON binding (JAXB), multi-tenancy, and composite persistence units.
-- `EclipseLink` emphasizes standards compliance and integration with enterprise Java (Jakarta EE) environments.
-- It may sometimes be slower than Hibernate in benchmarks but provides solid stability and is flexible in data source configurations.
-
-|Aspect|JPA|Hibernate|EclipseLink|
-|---|---|---|---|
-|Type|Specification (API)|JPA Implementation + ORM|JPA Reference Implementation|
-|Provided by|Java/Jakarta EE|Red Hat|Eclipse Foundation|
-|Features|Standardized persistence API|Implements JPA + extra features (caching, query language extensions)|Implements JPA + XML/JSON binding, multi-tenancy|
-|Performance|N/A|Mature, optimized|Solid but slightly behind Hibernate in some benchmarks|
-|Community Support|N/A|Large, active community|Smaller but stable community|
-|Usage Focus|API design|Widely used ORM framework|Enterprise Java compliance and advanced features|
 # Common Hibernate Configurations
 - `spring.jpa.hibernate.ddl-auto=update/create/validate/create-drop/none`
 - `spring.jpa.show-sql=true` (useful during development)
@@ -243,7 +120,7 @@ We can set the property to accept one of the following values:
 `spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL5Dialect`
 - Tells Hibernate which SQL dialect to use for database-specific SQL generation (e.g., MySQL, PostgreSQL, Oracle).
 - Spring Boot can auto-detect this dialect based on your `DataSource` or driver in most cases, so setting it explicitly is optional unless you want to override the default.
-# SQL Connection Configurations
+# MYSQL Connection Configurations
 ```text
 # application.properties
 spring.datasource.url=jdbc:mysql://localhost:3306/test?useSSL=false
@@ -279,6 +156,24 @@ Now, when we wish to use these variables in our application, we can refer to the
 spring.datasource.url=${DB_URL}
 spring.datasource.username=${DB_USERNAME}
 spring.datasource.password=${DB_PASSWORD}
+```
+# POSTGRESQL Connection Configurations
+```text
+# application.properties
+
+#DB Configuration  
+spring.datasource.url=jdbc:postgresql://localhost:5432/hospitaldb  
+spring.datasource.username=postgres  
+spring.datasource.password=post123  
+  
+spring.jpa.hibernate.ddl-auto=create  
+spring.jpa.show-sql=true  
+#spring.jpa.properties.hibernate.format_sql=false  
+  
+# Populate the database with fake data using the data.sql file  
+spring.jpa.defer-datasource-initialization=true  
+spring.sql.init.mode=always  
+spring.sql.init.data-locations=classpath:data.sql
 ```
 # Initializing the Database with a custom SQL file
 To initialize the database with custom SQL command at startup, we can define our own SQL commands in a file, for e.g., `data.sql`, and place it under the resources directory.
@@ -319,3 +214,48 @@ spring.sql.init.data-locations=classpath:data.sql
 - It specifies the locations of the SQL data scripts that Spring Boot should execute for initializing the database.
 - Here, it points to the file `data.sql` on the `classpath` which is usually at `src/main/resources`. Here the class path points to the `resources` folder.
 - It is possible to specify multiple paths if needed, but it is advised to use a single data script to initialize and populate the schema.
+# N+1 Query Problem
+- It is a common performance issue that arises when fetching data from a relational database through an ORM framework, like Hibernate.
+- It happens when fetching an entity results in additional query execution to fetch the related associations as well.
+- Although this problem is connected to lazy loading, it is not always the case.
+- It can arise form any relationship, but it typically occurs from `one-to-many` or `many-to-many` relationships.
+
+**Example:**
+- Suppose you have an entity "Author" with a one-to-many relationship to another entity "Book" (one author can have multiple books).
+- When you query a list of authors, Hibernate first executes one query to fetch all authors.
+- Then, for each author (N authors), it executes an additional query to fetch the books for that particular author.
+- This leads to a total of N+1 queries where N is the number of authors, resulting in a large number of database roundtrips and degraded performance.
+
+The reason this happens is usually because of the Hibernate's lazy loading strategy, in which the entities are fetched only when accessed. While lazy loading can reduce unnecessary data fetching, it unintentionally leads to many small queries in this scenario.
+
+**Why is N+1 problem a concern?**
+- It increases the number of SQL queries drastically.
+- Results in multiple database roundtrips instead of a single query.
+- Causes application performance to degrade especially when dealing with large datasets.
+## Solving N+1 Problem
+### Eager Fetching
+- Change the fetching strategy to eager loading using annotations like `@OneToMany(fetch = FetchType.EAGER)`.
+- This loads associated entities together with the main entity in a single query.
+- However, we need to be careful while using this strategy because the result depends on the relationships between the entities and our use case.
+- Eager fetching will get (N+1) results straight away whether we want to use the related entities or not.
+
+> Although eager fetch changed how Hibernate pulls the data, it’s hard to call it a successful optimization.
+### Fetch Joins
+- Instead of using the provided Hibernate queries, use JPQL or HQL with `JOIN FETCH` to fetch the main entity and the related entity at the same time.
+
+**For example;**
+```java
+import java.util.List;  
+  
+public interface PatientRepository  extends JpaRepository<Patient, Long> {  
+    @Query("select p from Patient p LEFT JOIN FETCH p.appointments")  
+    List<Patient> getAllPatientsWithAppointments();  
+}
+```
+- The above query will fetch the Patient as well as appointments in a single query, reducing the number of times we have to query the database.
+### Batch Fetching
+- We can also use `@BatchSize(size = N)` annotations to fetch related entities in batches rather than one by one.
+- This reduces the number of queries by grouping fetches.
+### Sub-Select Fetching
+- Use `@Fetch(FetchMode.SUBSELECT)` to fetch associated entities with a sub-select query.
+- This reduces multiple queries to fewer queries.

@@ -148,4 +148,14 @@ Instead, for modifications, you need to:
 **Why Not Projections**
 - Projections in Spring Data JPA are optimized for reading specific fields of an entity.
 - They provide a read-only view and do not support directly modifying or saving changes.
+## `@Modifying` Annotation
+- Spring Data JPA repository methods are by default considered read-only and are optimized for SELECT queries.
+- To execute modifying queries (UPDATE, DELETE, INSERT or DDL), you need to annotate the method with `@Modifying` alongside `@Query` to indicate that this query changes data.
+- This annotation enables the query to be executed as a modifying operation rather than a select.
+- It also provides features like automatic flushing and clearing of persistence context after the query execution to avoid stale entity state issues.
+## `@Transactional` Annotation For Modifications
 
+- Modifying queries must execute in a transactional context to insure data integrity and consistency.
+- Without a transaction, executing modifying JPA queries (UPDATE / DELETE) will throw `javax.persistence.TransactionRequiredException`.
+- The `@Transactional` ensures that the query participates in a transaction, so changes are either fully applied or rolled back in case of an error.
+- You can put @Transactional either on the service method calling the repository or directly on the repository method with @Modifying, but at least one transactional context must be active during query execution.

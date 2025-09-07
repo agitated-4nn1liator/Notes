@@ -136,7 +136,7 @@ private LocalDateTime updatedAt;
 private int tempDate;
 ```
 
-> Hibernate also provides annotations to define relationships like One-to-One, One-To-Many, Many-To-One, Many-To-Many. (See [[Hibernate And JPA#Relationships In Hibernate]])
+> Hibernate also provides annotations to define relationships like One-to-One, One-To-Many, Many-To-One, Many-To-Many. (See [[Hibernate#Relationships In Hibernate]])
 # `@Lob`
 - This makes a field as a large object (e.g., `Clob` or `Blob`).
 
