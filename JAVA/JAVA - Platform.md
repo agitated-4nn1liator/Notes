@@ -23,10 +23,10 @@ Since JVMs are platform independent, java programs also become platform independ
 JRE runs on top of an operating system. The JDK and JRE interact to create a sustainable runtime environment that runs JAVA program files on any computer.
 JRE uses 3 components to work:
 1. **Class Loader:** JAVA class libraries contain collections of pre-written code that can be called as needed. All java programs reference several class libraires. The JAVA class loader dynamically loads all class files into JVM on demand.
-2. **Bytecode Verifier:** JDK has a compiler that converts the English-like code to machine code called bytecode. The bytecode verifier in JRE checks the format and accuracy of the JAVA code before loading it into the JVM. If the coed violates any system integrity and access rights, the class files will not be loaded into JVM.
+2. **Bytecode Verifier:** JDK has a compiler that converts the English-like code to machine code called bytecode. The bytecode verifier in JRE checks the format and accuracy of the JAVA code before loading it into the JVM. If the code violates any system integrity and access rights, the class files will not be loaded into JVM.
 3. **Interpreter:** After the JAVA bytecode is successfully loaded, the JAVA interpreter creates the JVM instance that runs the JAVA program.
 ## JVM (Java Virtual Machine)
-It is the software that runs Java program line by line. It allows the computer to run JAVA program as well as programs written in other languages that are also compiled to java bytecode. The JVM translated bytecode into machine code.
+It is the software that runs Java program line by line. It allows the computer to run JAVA program as well as programs written in other languages that are also compiled to java bytecode. The JVM translates bytecode into machine code.
 ![[relationshipBetweenJavaComponents.png | center | 450]]
 ## Difference Between JRE, JVM and JDK
 JDK is a software package, an implementation of the java platform specification, that contains a compiler, a debugger, and other tools commonly found in any other software development environment along with the JRE.
@@ -111,7 +111,7 @@ But it is just a request to the JVM to invoke the GC. It decides whether the obj
 - Just before destroying the object, the GC calls `finalize()` method on the object.
 - `finalize()` is present in the 'Object' class with the prototype: 
 `protected void finalize() throws Throwable`
-- It needs to be overridden in a class, if we want it perform any task before the object is destroyed. To override it:
+- It needs to be overridden in a class, if we want it to perform any task before the object is destroyed. To override it:
 ```JAVA
 @Override protected void finalize() throws Throwable {
 	//code

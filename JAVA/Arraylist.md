@@ -72,7 +72,7 @@ ArrayList<Type> arrayList = new ArrayList<>();
 
 **Some Key Points of `ArrayList` in Java:**
 1. `ArrayList` is Underlined data Structure Resizable Array or Growable Array.
-2. ArrayList Duplicates Are Allowed.
+2. `ArrayList` Duplicates Are Allowed.
 3. Insertion Order is Preserved.
 4. Heterogeneous objects are allowed.
 5. Null insertion is possible.

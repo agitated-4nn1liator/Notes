@@ -22,7 +22,7 @@
 
 | **Parameter**             | **Maven**                                                                                   | **Gradle**                                                                                                              |
 | ------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Confiduration**         | Uses XML files (`pom.xml`) for project description, dependencies, and build configurations. | Uses Groovy or Kotlin-based scripts (`build.gradle`, `build.gradle.kts`) for project configuration and build logic.     |
+| **Configuration**         | Uses XML files (`pom.xml`) for project description, dependencies, and build configurations. | Uses Groovy or Kotlin-based scripts (`build.gradle`, `build.gradle.kts`) for project configuration and build logic.     |
 | **Build Process**         | Follows a defined lifecycle with phases like compile, test, package, and deploy.            | Offers more flexibility with its DSL, allowing for customized build tasks and workflows.                                |
 | **Dependency Management** | Manages dependencies using a central repository (like Maven Central).                       | Similar to Maven, relies on a central repository for dependencies.                                                      |
 | **Project Struture**      | Implies a specific structure with well-defined directories for source, tests, etc.          | Provides more flexibility in project organization, allowing for custom directories and build configurations.            |

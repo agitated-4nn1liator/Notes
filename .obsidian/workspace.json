@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c4bd68d9bde40ba5",
+        "id": "384e18731aaeb34f",
         "type": "tabs",
         "children": [
           {
-            "id": "c145b16e095b78bd",
+            "id": "9235ac6dfa86ae26",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate.md",
+                "file": "JAVA/JAVA Basics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hibernate"
+              "title": "JAVA Basics"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 234.5
   },
   "right": {
     "id": "87f2d02151a668ca",
@@ -165,52 +165,53 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "c145b16e095b78bd",
+  "active": "9235ac6dfa86ae26",
   "lastOpenFiles": [
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Transactions With Spring And JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Spring Data JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Sorting And Pagination.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Relationship Mappings In Spring Data JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Projection In Spring Data JPA.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Local And Production Database.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Annotations.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Cascading.md",
-    "Spring Boot/Image Assets/Module 3/owning_side_and_inverse_side.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-21 141052.png",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Entity Lifecycle.md",
-    "Spring Boot/Essential Annotations.md",
-    "Spring Boot/Image Assets/Module 3/er_diagram.png",
-    "Spring Boot/Image Assets/Module 3/Screenshot 2025-08-20 161356.png",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Spring Annotations.md",
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate Session Interface.md",
-    "DBMS/Entity-Relationship(ER) Diagram.md",
-    "DBMS/Image Assets/ER_Diagram_Assets/ERD_example.png",
-    "DBMS/Image Assets/ER_Diagram_Assets/Screenshot 2025-08-18 121129.png",
-    "DBMS/Image Assets/ER_Diagram_Assets/cardinalities_example.png",
-    "DBMS/Image Assets/ER_Diagram_Assets/cardinalities.png",
-    "DBMS/Image Assets/ER_Diagram_Assets/Screenshot 2025-08-17 163624.png",
-    "DBMS/Image Assets/ER_Diagram_Assets/Screenshot 2025-08-17 163417.png",
+    "JAVA/JAVA - Platform.md",
+    "JAVA/JAVA Basics.md",
+    "JAVA/Object Oriented Programming in JAVA.md",
+    "Programming Concepts/Programming Paradigms.md",
+    "Programming Concepts/SOLID Design Principles.md",
+    "Web Development/JavaScript/Development Environment - Tools And Tips.md",
+    "Web Development/JavaScript/JavaScript Fundamentals.md",
+    "Web Development/JavaScript/OOPs In JavaScript.md",
+    "Web Development/JavaScript/JS Concepts.md",
+    "Web Development/JavaScript/Data Structures In JavaScript.md",
+    "Web Development/JavaScript/JS Functions.md",
+    "Web Development/JavaScript/JS Versions.md",
+    "Web Development/JavaScript/JS_assets/using-modern-js.png",
+    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123918.png",
+    "Web Development/JavaScript/JS_assets/backwards-compatibility - Copy.png",
+    "Web Development/JavaScript/JS_assets/backwards-compatibility.png",
+    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123554.png",
+    "Web Development/JavaScript/JS_assets/js-history.png",
+    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123316.png",
+    "Untitled.md",
+    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Beans.md",
+    "Web Development/CSS/CSS Specificity.md",
+    "Web Development/CSS/Creating Custom Shape Divs.md",
+    "Web Development/CSS/CSS.md",
+    "Web Development/CSS/CSS Layouts.md",
+    "JAVA/String Constant Pool.md",
+    "JAVA/Strings in JAVA.md",
+    "JAVA/String Buffer Class in JAVA.md",
+    "JAVA/Streams API.md",
+    "JAVA/Optional Class.md",
+    "JAVA/Memory Allocation In Java.md",
+    "JAVA/Functional Interface.md",
+    "JAVA/Enum Types.md",
+    "Web Development/JavaScript/JS_assets/js-releases.png",
+    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-18 181815.png",
+    "Web Development/JavaScript/JS_assets/technologies-of-web.png",
+    "Web Development/JavaScript/JS_assets",
+    "Web Development/JavaScript/New folder",
+    "Web Development/JavaScript",
     "DBMS/Image Assets/ER_Diagram_Assets",
     "DBMS/Image Assets/New folder",
-    "DBMS/DFD (Data Flow Diagram).md",
-    "DBMS/DBMS - Database Management Systems.md",
-    "DBMS/Database Index.md",
-    "APIs/POSTMAN.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Input Validation.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Exception Handling in Spring Boot.md",
-    "Spring Boot/Module 2_Spring Boot MVC And RESTful APIs/Annotations - WEB.md",
     "APIs/POSTMAN",
-    "JAVA/Enum Types.md",
-    "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Dependency Injection.md",
     "Git/Git Commands CheatSheet.pdf",
-    "Git/Git - Basics.md",
     "Software Development/Software Design",
     "Programming Concepts/UNIX Commands",
-    "Development Tools/jq",
-    "Development Tools",
-    "Development Tools/cURL/everything-curl.pdf",
-    "Development Tools/cURL"
+    "Development Tools/jq"
   ]
 }

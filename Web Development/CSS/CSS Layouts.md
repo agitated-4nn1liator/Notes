@@ -116,9 +116,9 @@ While placing an item in a grid container, we can refer to these line numbers. *
 Same can be done with the rows by setting the values for `grid-row-start` and `grid-row-end`
 #### CSS Grid Properties
 
-| Property | Description |
-| ---- | ---- |
-| column-gap | Specifies the gap between the columns |
-| gap | shorthand property for row and column gap properties |
-| grid |  |
-SOurce article: https://www.w3schools.com/css/css_grid.asp
+| Property   | Description                                          |
+| ---------- | ---------------------------------------------------- |
+| column-gap | Specifies the gap between the columns                |
+| gap        | shorthand property for row and column gap properties |
+| grid       |                                                      |
+Source article: https://www.w3schools.com/css/css_grid.asp

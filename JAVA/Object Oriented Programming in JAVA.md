@@ -1,5 +1,6 @@
 - OOP is a programming paradigm that organizes software design around data, or objects rather than function or logic.
 - This approach allows developers to model real-world entities and their interactions through classes and objects, promoting code reusability, scalability, and maintainability.
+- The 4 main concepts of OOP are - Abstraction, Encapsulation, Inheritance and Polymorphism.
 
 **Benefits of OOP:**
 - **Modularity:** A large code can be divided into separate modules or classes, making it easier to manage.
@@ -10,7 +11,7 @@
 - A class is a blueprint for creating objects.
 - It defines properties(attributes) and methods(functions) that the created objects will have.
 - There are pre-defined classes as well as user-defined classes.
-- In JAVA, classes can be public and default. However, they can not be private or protected.
+- In JAVA, classes can be public or default. However, they can not be private or protected.
 
 |                  | **private** | **protected** | **public** | **default** |
 | ---------------- | ----------- | ------------- | ---------- | ----------- |
@@ -87,7 +88,7 @@ In the above case, `v` is an object of Car but is referenced by the `Vehicle` cl
 - It also implements data hiding.
 ## Bundling of Data and Methods
 - Encapsulation combines both data and methods that operate on that data within a single cohesive unit called a class.
-- This encapsulation of data ant its methods allows the class to control how that data is accessed and modified.
+- This encapsulation of data and its methods allows the class to control how that data is accessed and modified.
 - It ensures that internal state of the object remains consistent and valid.
 ## Data Hiding
 - Data hiding is one of the primary benefits of encapsulation.
@@ -599,7 +600,7 @@ com/
 **Abstract Methods:**
 - Abstract methods can be declared in abstract classes.
 - Methods within an interface are abstract by default, unless they are static or default.
-- Abstract methods do not specify a body an thus don't provide an implementation.
+- Abstract methods do not specify a body and thus don't provide an implementation.
 - They are intended to be overridden.
 - Abstract methods are declared using the `abstract` keyword and can only be declared in an abstract class or an interface.
 - They end with semi-colons instead of curly braces.
@@ -713,6 +714,15 @@ up, down, left, right, diagonal(by 1 step)
 | Methods and properties can have any access modifier (public, private, protected or default). | All methods are implicitly public, can not have private or protected methods.                     |
 | Can have final, non-final, static and non-static member variables.                           | Can only have constants that are implicitly public, static and final.                             |
 | Can have constructors to initialize the variables when a subclass in instantiated.           | Can not have constructors.                                                                        |
+**Need for Abstract Classes and Interfaces:**
+
+| **Abstract Class**                                             | **Interface**                                                                                       |
+| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Can have method bodies.                                        | Primarily, methods did not have bodies but after Java 8, static and default methods can be defined. |
+| Can have constructors.                                         | Can not have constructors.                                                                          |
+| Can contain final, non-final, static and non-static variables. | Can have only `public static final` variables, essentially constants.                               |
+| Members can be private or protected as well.                   | Members  must be public.                                                                            |
+| Doesn't support multiple inheritance.                          | Supports multiple inheritance.                                                                      |
 # Static Keyword
 - Static keyword in java is used to share the same variable or method of a given class among all the instances of that particular class.
 - Properties, Methods, blocks and nested classes can be made static.

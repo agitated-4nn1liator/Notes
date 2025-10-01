@@ -231,7 +231,7 @@ public class Department {
 - This causes bot entities to be mapped independently.
 - This results in the creation of two separate database relationships rather than one unified association.
 # Join Columns
-- Join columns are columns used to combine rows from tow or more tables in a database based on a related column between them.
+- Join columns are columns used to combine rows from two or more tables in a database based on a related column between them.
 - When you perform a join operation (like INNER JOIN, LEFT JOIN, etc.), the database uses these join columns to match rows from each table.
 ## `@JoinColumn`
 - It is a JPA-specific annotation which is used to specify the column that acts as a foreign key linking two columns in a database relationship.
