@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVA/JAVA Basics.md",
+                "file": "Web Development/JavaScript/OOPs In JavaScript.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JAVA Basics"
+              "title": "OOPs In JavaScript"
             }
           }
         ]
@@ -165,20 +165,20 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "9235ac6dfa86ae26",
+  "active": "21431698758637fb",
   "lastOpenFiles": [
-    "JAVA/JAVA - Platform.md",
+    "Web Development/JavaScript/JS Versions.md",
+    "Web Development/JavaScript/JS Functions.md",
+    "Web Development/JavaScript/JS Concepts.md",
+    "Web Development/JavaScript/JavaScript Fundamentals.md",
+    "Web Development/JavaScript/Development Environment - Tools And Tips.md",
+    "Web Development/JavaScript/Data Structures In JavaScript.md",
     "JAVA/JAVA Basics.md",
+    "JAVA/JAVA - Platform.md",
     "JAVA/Object Oriented Programming in JAVA.md",
     "Programming Concepts/Programming Paradigms.md",
     "Programming Concepts/SOLID Design Principles.md",
-    "Web Development/JavaScript/Development Environment - Tools And Tips.md",
-    "Web Development/JavaScript/JavaScript Fundamentals.md",
     "Web Development/JavaScript/OOPs In JavaScript.md",
-    "Web Development/JavaScript/JS Concepts.md",
-    "Web Development/JavaScript/Data Structures In JavaScript.md",
-    "Web Development/JavaScript/JS Functions.md",
-    "Web Development/JavaScript/JS Versions.md",
     "Web Development/JavaScript/JS_assets/using-modern-js.png",
     "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123918.png",
     "Web Development/JavaScript/JS_assets/backwards-compatibility - Copy.png",
