@@ -11,17 +11,42 @@
             "id": "9235ac6dfa86ae26",
             "type": "leaf",
             "state": {
+              "type": "pdf",
+              "state": {
+                "file": "DBMS/SQL/Course Docs/01_SQL_Introduction.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "01_SQL_Introduction"
+            }
+          },
+          {
+            "id": "f41f0a60d1690bed",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "DBMS/SQL/Course Docs/02_Query_Data_SELECT.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "02_Query_Data_SELECT"
+            }
+          },
+          {
+            "id": "a6c8257d92e9d61c",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "Web Development/JavaScript/OOPs In JavaScript.md",
+                "file": "DBMS/SQL/DDL (Data Definition Language).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OOPs In JavaScript"
+              "title": "DDL (Data Definition Language)"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -78,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 234.5
+    "width": 234.5,
+    "collapsed": true
   },
   "right": {
     "id": "87f2d02151a668ca",
@@ -165,8 +191,37 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "21431698758637fb",
+  "active": "a6c8257d92e9d61c",
   "lastOpenFiles": [
+    "Untitled.md",
+    "DBMS/SQL/DDL (Data Definition Language).md",
+    "DBMS/SQL/DQL (Data Query Language).md",
+    "DBMS/SQL/SQL - Basics.md",
+    "DBMS/SQL/SQL Functions.md",
+    "DBMS/SQL/Course Docs/02_Query_Data_SELECT.pdf",
+    "DBMS/SQL/Course Docs/01_SQL_Introduction.pdf",
+    "DBMS/SQL/DML (Data Manipulation Language).md",
+    "DBMS/Image Assets/SQL_Assests/sql_commands.jpg",
+    "DBMS/Image Assets/SQL_Assests/Unconfirmed 245387.crdownload",
+    "DBMS/Image Assets/SQL_Assests/DBMS_architecture.png",
+    "DBMS/Image Assets/SQL_Assests/Screenshot 2025-10-26 124230.png",
+    "DBMS/Image Assets/SQL_Assests/schema.jpg",
+    "DBMS/Image Assets/SQL_Assests/Unconfirmed 201936.crdownload",
+    "Excalidraw/Drawing 2025-10-21 15.49.14.excalidraw.md",
+    "DBMS/SQL/Course Docs/12_SQL_Projects_ETL.pdf",
+    "DBMS/SQL/Course Docs/12_SQL_Projects_Data_Analytics.pdf",
+    "DBMS/SQL/Course Docs/12_SQL_Projects.pdf",
+    "DBMS/SQL/Course Docs/11_AI_and_SQL.pdf",
+    "DBMS/SQL/Course Docs/10_SQL 30 Performance Tips.pdf",
+    "DBMS/SQL/Course Docs/10_Performance_Optimization.pdf",
+    "DBMS/SQL/Course Docs/00_SalesDB_DataModel.png",
+    "DBMS/SQL/Course Docs/docs/00_SalesDB_DataModel.png",
+    "DBMS/Image Assets/SQL_Assests/types_of_database.png",
+    "DBMS/Image Assets/SQL_Assests/Screenshot 2025-10-21 155414.png",
+    "Screenshot 2025-10-21 154651.png",
+    "DBMS/SQL - Overview.md",
+    "DBMS/Database Index.md",
+    "Web Development/JavaScript/OOPs In JavaScript.md",
     "Web Development/JavaScript/JS Versions.md",
     "Web Development/JavaScript/JS Functions.md",
     "Web Development/JavaScript/JS Concepts.md",
@@ -178,40 +233,11 @@
     "JAVA/Object Oriented Programming in JAVA.md",
     "Programming Concepts/Programming Paradigms.md",
     "Programming Concepts/SOLID Design Principles.md",
-    "Web Development/JavaScript/OOPs In JavaScript.md",
     "Web Development/JavaScript/JS_assets/using-modern-js.png",
-    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123918.png",
-    "Web Development/JavaScript/JS_assets/backwards-compatibility - Copy.png",
-    "Web Development/JavaScript/JS_assets/backwards-compatibility.png",
-    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123554.png",
-    "Web Development/JavaScript/JS_assets/js-history.png",
-    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-22 123316.png",
-    "Untitled.md",
     "Spring Boot/Module 1_Introduction To Spring And Spring Boot/Beans.md",
     "Web Development/CSS/CSS Specificity.md",
     "Web Development/CSS/Creating Custom Shape Divs.md",
     "Web Development/CSS/CSS.md",
-    "Web Development/CSS/CSS Layouts.md",
-    "JAVA/String Constant Pool.md",
-    "JAVA/Strings in JAVA.md",
-    "JAVA/String Buffer Class in JAVA.md",
-    "JAVA/Streams API.md",
-    "JAVA/Optional Class.md",
-    "JAVA/Memory Allocation In Java.md",
-    "JAVA/Functional Interface.md",
-    "JAVA/Enum Types.md",
-    "Web Development/JavaScript/JS_assets/js-releases.png",
-    "Web Development/JavaScript/JS_assets/Screenshot 2025-09-18 181815.png",
-    "Web Development/JavaScript/JS_assets/technologies-of-web.png",
-    "Web Development/JavaScript/JS_assets",
-    "Web Development/JavaScript/New folder",
-    "Web Development/JavaScript",
-    "DBMS/Image Assets/ER_Diagram_Assets",
-    "DBMS/Image Assets/New folder",
-    "APIs/POSTMAN",
-    "Git/Git Commands CheatSheet.pdf",
-    "Software Development/Software Design",
-    "Programming Concepts/UNIX Commands",
-    "Development Tools/jq"
+    "Web Development/CSS/CSS Layouts.md"
   ]
 }
