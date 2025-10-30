@@ -2,14 +2,14 @@
 
 `Interface Comparator<T>`
 T - the type of objects that may be compared by this comparator
-It is a [[Functional Interface]] and can therefore be used as the assignment target for a lambda expression or a method reference.
+It is a [[Functional Interfaces]] and can therefore be used as the assignment target for a lambda expression or a method reference.
 **Definition:**
 ```java
 @FunctionalInterface
 public interface Comparator<T>
 ```
 - Used to order objects of an arbitrary class.
-- Not to be confused with [[Comparable Interface in JAVA]] which is implemented by the class to be sorted.
+- Not to be confused with [[Comparable Interface]] which is implemented by the class to be sorted.
 - It is implemented in a separate class.
 
 **Syntax:**
