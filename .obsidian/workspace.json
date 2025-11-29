@@ -4,21 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "2036a2a4dad99ad5",
+        "id": "5fdad6758b93945f",
         "type": "tabs",
         "children": [
           {
-            "id": "d48aa6cce11187b4",
+            "id": "5cacb1e6c1000a43",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
+                "file": "Game Development/Unity/Learning Guide And Tools/Suggested Topics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data Access Object (DAO) Design Pattern"
+              "title": "Suggested Topics"
+            }
+          },
+          {
+            "id": "8744785b6ddd22f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game Development/Unity/Learning Guide And Tools/Advanced Topics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Advanced Topics"
+            }
+          },
+          {
+            "id": "9bdf2dc84a9a96bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Game Development/Unity/Components/Sprite Shape Controller.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sprite Shape Controller"
             }
           }
         ]
@@ -78,8 +106,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 219.5,
-    "collapsed": true
+    "width": 223.5110321044922
   },
   "right": {
     "id": "87f2d02151a668ca",
@@ -95,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
+                "file": "Game Development/Unity/Components/Sprite Renderer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +132,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Data Access Object (DAO) Design Pattern"
+              "title": "Backlinks for Sprite Renderer"
             }
           },
           {
@@ -114,12 +141,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
+                "file": "Game Development/Unity/MonoBehaviour.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Data Access Object (DAO) Design Pattern"
+              "title": "Outgoing links from MonoBehaviour"
             }
           },
           {
@@ -147,8 +174,7 @@
               "title": "Outline of CSS"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -167,53 +193,53 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "d48aa6cce11187b4",
+  "active": "5cacb1e6c1000a43",
   "lastOpenFiles": [
-    "Spring Boot/Module 3_Hibernate And Spring Boot Data JPA/Hibernate.md",
-    "Software Development/Software Design/Data Access Object (DAO) Design Pattern.md",
-    "Software Development/Software Design/Software Design Patterns - Overview.md",
-    "Programming Concepts/Build Configurations.md",
-    "Programming Concepts/Bitmask And Binary Representation (Bit Manipulation).md",
-    "Programming Concepts/UNIX Commands/grep.md",
-    "JAVA/Functional Interfaces.md",
-    "JAVA/Comparable Interface.md",
-    "DBMS/SQL/Course Docs/02_Query_Data_SELECT-compressed.pdf",
-    "DBMS/SQL/DDL (Data Definition Language).md",
+    "Game Development/Unity/Components/Sprite Shape Controller.md",
+    "Game Development/Unity/Game Objects/Sprite Shapes.md",
+    "Game Development/Unity/Learning Guide And Tools/Suggested Topics.md",
+    "Game Development/Unity/Learning Guide And Tools/Advanced Topics.md",
+    "Game Development/Unity/Render Pipelines.md",
+    "Game Development/Unity/Project Structure.md",
+    "Game Development/Unity/Prefabs.md",
+    "Game Development/Unity/MonoBehaviour.md",
+    "Game Development/Unity/Game Objects/Sprites.md",
+    "Game Development/Unity/Game Objects/Global Volume.md",
+    "Game Development/Unity/Game Objects/Global Light 2D.md",
+    "Game Development/Unity/Components/Sprite Shape Renderer.md",
+    "Game Development/Unity/Components/Sprite Renderer.md",
+    "Untitled.base",
+    "Game Development/Unity/Game Objects",
+    "Game Development/Unity/Post Processing.md",
+    "Game Development/Unity/Game Objects.md",
+    "Game Development/Unity/Learning Guide And Tools/Unity Assets.md",
+    "Game Development/Unity/Components.md",
+    "Game Development/Unity/Learning Guide And Tools",
+    "Game Development/Unity/Components",
+    "Game Development/Unity/Unity_Assets/buil-in_render_pipeline.png",
+    "Game Development/Unity/Unity_Assets/Screenshot 2025-11-10 192339.png",
+    "Game Development/Unity/Unity_Assets/HDRP_example.png",
+    "Game Development/Unity/Unity_Assets/Screenshot 2025-11-10 192250.png",
+    "Game Development/Unity/Unity_Assets/URP_example.png",
+    "Game Development/Unity/Unity_Assets/Screenshot 2025-11-10 192055.png",
+    "Game Development/Unity/Unity_Assets/how_render_pipelines_work.png",
+    "Game Development/Unity/Unity_Assets/Unconfirmed 973335.crdownload",
+    "Game Development/Unity/Unity_Assets",
+    "C Sharp Programming/C Sharp Programming.md",
+    "C Sharp Programming/Arrays in C Sharp.md",
+    "Game Development/Game Engines/Choosing A Game Engine.md",
+    "Game Development/Unity",
+    "Web Development/CSS/Creating Custom Shape Divs.md",
+    "Game Development/Game Engines/Game_Engines_Assets/export-features.png",
+    "Game Development/Game Engines/Game_Engines_Assets/game-engines-by-purpose.png",
+    "Game Development/Game Engines/Game_Engines_Assets/Screenshot 2025-11-06 151933.png",
+    "Development Tools/cURL/everything-curl.pdf",
+    "DBMS/SQL/Filtering Data.md",
+    "Game Development/Game Engines/Game_Engines_Assets",
+    "Game Development/Game Engines",
     "Untitled.md",
-    "DBMS/SQL/DQL (Data Query Language).md",
-    "DBMS/SQL/SQL - Basics.md",
-    "DBMS/SQL/SQL Functions.md",
-    "DBMS/SQL/Course Docs/02_Query_Data_SELECT.pdf",
-    "DBMS/SQL/Course Docs/01_SQL_Introduction.pdf",
     "DBMS/SQL/DML (Data Manipulation Language).md",
-    "DBMS/Image Assets/SQL_Assests/sql_commands.jpg",
-    "DBMS/Image Assets/SQL_Assests/Unconfirmed 245387.crdownload",
-    "DBMS/Image Assets/SQL_Assests/DBMS_architecture.png",
-    "DBMS/Image Assets/SQL_Assests/Screenshot 2025-10-26 124230.png",
-    "DBMS/Image Assets/SQL_Assests/schema.jpg",
-    "DBMS/Image Assets/SQL_Assests/Unconfirmed 201936.crdownload",
-    "Excalidraw/Drawing 2025-10-21 15.49.14.excalidraw.md",
-    "DBMS/SQL/Course Docs/12_SQL_Projects_ETL.pdf",
-    "DBMS/SQL/Course Docs/12_SQL_Projects_Data_Analytics.pdf",
-    "DBMS/SQL/Course Docs/12_SQL_Projects.pdf",
-    "DBMS/SQL/Course Docs/11_AI_and_SQL.pdf",
-    "DBMS/SQL/Course Docs/10_SQL 30 Performance Tips.pdf",
-    "DBMS/SQL/Course Docs/00_SalesDB_DataModel.png",
-    "DBMS/SQL/Course Docs/docs/00_SalesDB_DataModel.png",
-    "DBMS/Image Assets/SQL_Assests/types_of_database.png",
-    "DBMS/Image Assets/SQL_Assests/Screenshot 2025-10-21 155414.png",
-    "Screenshot 2025-10-21 154651.png",
-    "DBMS/SQL - Overview.md",
-    "DBMS/Database Index.md",
-    "Web Development/JavaScript/OOPs In JavaScript.md",
-    "Web Development/JavaScript/JS Versions.md",
-    "Web Development/JavaScript/JS Functions.md",
-    "Web Development/JavaScript/JS Concepts.md",
-    "Web Development/JavaScript/JavaScript Fundamentals.md",
-    "Web Development/JavaScript/Development Environment - Tools And Tips.md",
-    "Web Development/JavaScript/Data Structures In JavaScript.md",
-    "JAVA/JAVA Basics.md",
-    "JAVA/JAVA - Platform.md",
-    "Web Development/JavaScript/JS_assets/using-modern-js.png"
+    "DBMS/SQL/SQL - Basics.md",
+    "DBMS/SQL/SQL Functions.md"
   ]
 }

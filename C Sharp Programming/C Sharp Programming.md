@@ -5,7 +5,7 @@
 * It is a general purpose high-level programming language which supports multiple [[Programming Paradigms]].
 * It is approved as a standard by ECMA(European Computer Manufacturers Association) and ISO(International Organization for Standardization.
 * It is designed for CLI([[Common Language Infrastructure]]).
-* It has a huge community support. You can refer to Stack Overflow, Github, etc.
+* It has a huge community support. You can refer to Stack Overflow, `Github`, etc.
 * It is used to develop web apps, desktop apps, mobile apps, games and much more.
 * It is intended for use in developing software components suitable for deployment in distributed environments.
 ## Features of C-sharp
@@ -56,7 +56,7 @@ Variables are identifiers associated with values. They are declared by writing t
 1. **Local Variables:** declared within a block.
 2. **Instance or non-static variables:** declared in a class and unique to the object.
 3. **Static or class variables:** declared within a class and is common to all the instances of the class.
-4. **Constance variables:** can not be changed throughout the program's execution.
+4. **Constant variables:** can not be changed throughout the program's execution.
 5. **Read Only variables:** values can only be assigned once, either at declaration or in a constructor and can not be changed afterwards.
 # Data Types
 * Data types specify the type of data that a valid C# variable can hold.
@@ -99,8 +99,8 @@ Using the `f` suffix is a way to be explicit about the data you want to use, and
 **Demonstration:**
 ```C#
 float f1 = 1.0f;  //Explicitly a float
-float f2 = 1,0;   // Implicitly converted from double, potential data loss
-double d = 1,0;  // Explicitly a double
+float f2 = 1.0;   // Implicitly converted from double, potential data loss
+double d = 1.0;  // Explicitly a double
 ```
 ### `var` keyword
 * The `var` keyword is used to declare an implicit type variable.
@@ -147,7 +147,7 @@ The type of the `demoVariable` will be `int`. And after we assign the character 
 * Whitespace following the opening quote is ignored.
 
 **Embedding quotes:**
-* To embed triple quotes (""") within the raw string, you can use for quotes("""") to start and end the sequence.
+* To embed triple quotes (""") within the raw string, you can use four quotes("""") to start and end the sequence.
 
 **Interpolation:**
 * Raw string literals support string interpolation using the `$$` prefix.
@@ -219,6 +219,7 @@ This is a demoString with value 0
 
 ### Structure of an interpolated string
 `{<interpolationExpression>[,<alignment>][:<formatString>]}`
+
 >[!Note]
 >Elements in square brackets are optional.
 
@@ -317,7 +318,7 @@ Query expressions consist of a set of clauses written in a syntax similar to SQL
 | by         | Contextual keyword in `group` clause.                                                                                    |
 | ascending  | Contextual keyword in `orderby` clause.                                                                                  |
 | descending | Contextual keyword in `orderby` clause.                                                                                  |
-* A query expression must start with a `form` clause and end with a `select` or `group` clause.
+* A query expression must start with a `from` clause and end with a `select` or `group` clause.
 * Between these clauses, optional clauses can be used to perform query operations.
 * To store the query, we must use `IEnumerable` type variable.
 * It provides a `IEnumerator.MoveNext()` method to iterate elements.
@@ -397,7 +398,7 @@ The following table lists the C# operators starting with the highest precedence 
 | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `&=`, \|=, `^=`, `<<=`, `>>=`, `>>>=`, `=>`                                                                                                                           | Assignment and Lambda declarations           |
 ### Null-Coalescing Operator
 * The null-coalescing operator (`??`) will return the left hand side when not null.
-* It it is null, it will return the right hand side.
+* If it is null, it will return the right hand side.
 
 **For example,**
 ```C#
@@ -828,7 +829,7 @@ myArray[0] = new int[2] {1, 2};
 myArray[1] = new int[3] {3, 4, 5};
 myArray[2] = new int[4] {6, 7, 8, 9};
 ```
-![[jaggedArray.png | center | 200]]
+![[C Sharp Programming/CSharp_Programming_Assests/jaggedArray.png| center | 200]]
 ## Manipulating Arrays
 ### Initializing 1D Arrays
 To initialize an array and assign the elements at the same time, use the following syntax:

@@ -32,6 +32,10 @@ SELECT * FROM students;
 ```sql
 SELECT * FROM students WHERE age > 20;
 ```
+
+> [!Note]
+> To check whether a field is null, we can use the following syntax:
+> `SELECT * FROM table_name WHERE field_name IS NULL;`
 ## ORDER BY
 - Sorts query results by one or more columns.
 

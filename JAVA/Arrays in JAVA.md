@@ -257,7 +257,7 @@ int[][] matrix = {
 - This makes it suitable for scenarios where data doesn't fit in a regular rectangular format.
 - In Jagged array, each row is treated as a separate one-dimensional array, leading to non-contiguous memory allocation for different rows.
 
-![[JAVA/Image Assets/jaggedArray.png | center | 550]]
+![[JAVA/JAVA_Assets/jaggedArray.png| center | 550]]
 
 **Declaration and Initialization:**
 - Jagged arrays can be initialized in various ways, such as:

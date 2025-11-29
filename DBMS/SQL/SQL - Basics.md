@@ -156,17 +156,6 @@ They are the names we assign to different database objects (Databases, Tables, C
 **Rules:**
 - Must start with a **letter** or **underscore**.
 - Can contain letters, digits, and underscores.
-## Operators
-Operators perform operations on data, such as comparisons, arithmetic, or logical tests.
-
-| **Type**       | **Example**                             | **Description**                                     |
-| -------------- | --------------------------------------- | --------------------------------------------------- |
-| **Arithmetic** | `+`, `-`, `*`, `/`, `%`                 | Performs mathematical operations                    |
-| **Comparison** | `=`, `!=`, `<`, `>`, `<=`, `>=`         | Compare values                                      |
-| **Logical**    | `AND`, `OR`, `NOT`                      | Combine conditions by performing logical operations |
-| **Bitwise**    | `&`, `^`, `~`, `<<`, `>>`, `BITWISE OR` | To perform bitwise operations                       |
-| **Assignment** | `:=`                                    | Assign values                                       |
-| **Other**      | `IN`, `BETWEEN`, `LIKE`, `IS NULL`      | Special comparisons                                 |
 ## Aliases
 - They are temporary names assigned to tables or columns for the duration of a query.
 

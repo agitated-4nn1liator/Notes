@@ -287,7 +287,7 @@ See [[Build Automation Tools#Maven]]
 
 **Site lifecycle:** Generates project documentation and reports. Phases include `pre-site`, `site`, `post-site`, and `site-deploy`.
 ## Maven Commands
-In a spring boot project, we can build and run our project with maven even if maven is not installed in our system using the Maven wrapper utility (`mvnw`). (See [[Project Structure#`mvnw`]])
+In a spring boot project, we can build and run our project with maven even if maven is not installed in our system using the Maven wrapper utility (`mvnw`). (See [[Spring Boot/Module 1_Introduction To Spring And Spring Boot/Project Structure#`mvnw`]])
 
 To run maven commands without installing maven, use:
 ```shell
