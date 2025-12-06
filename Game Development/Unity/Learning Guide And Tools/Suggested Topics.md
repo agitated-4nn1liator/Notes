@@ -11,10 +11,11 @@
 # Assets (Project Window)
 - [x] Prefabs - pre fabricated object (making new prefabs)
 - [x] Prefab variants
-- [ ] Sprite shape profile / Sprite shape controller
+- [x] Sprite shape profile
+- [x] Sprite shape controller
 # Game Components
-- [ ] Sprite renderer
-- [ ] Rigid body component and rigid body 2d (also its different properties - refer to Unity editor)
+- [x] Sprite renderer
+- [x] Rigid body component and rigid body 2d (also its different properties - refer to Unity editor)
 - [ ] RigidBody2D properties - Simulated, Mass, Linear Damping (friction), angular damping (rotation friction), gravity scale, interpolate
 - [ ] Collider components (such as box collider, polygon collider, etc)
 
@@ -123,3 +124,169 @@ public class LandingPadVisual : MonoBehaviour
     }
 }
 ```
+# Thruster Visuals
+```cs
+using UnityEngine;
+
+public class LanderVisuals : MonoBehaviour
+{
+    // Adding references to the thruster particle systems
+    [SerializeField] private ParticleSystem leftThrusterParticleSystem;
+    [SerializeField] private ParticleSystem middleThrusterParticleSystem;
+    [SerializeField] private ParticleSystem rightThrusterParticleSystem;
+
+    private void Start()
+    {
+        // Diabling the left thruster particle system
+        ParticleSystem.EmissionModule leftThrusterEmission = leftThrusterParticleSystem.emission;
+        leftThrusterEmission.enabled = false;
+    }
+}
+```
+- [ ] C Sharp Events
+- [ ] Delegates
+- [ ] Null Conditional Operator
+
+**Using events in the Lander Script to trigger events based on what buttons are being pressed**
+```cs
+using System;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class Lander : MonoBehaviour
+{
+    public event EventHandler OnUpForce;
+    public event EventHandler OnRightForce;
+    public event EventHandler OnLeftForce;
+
+    private Rigidbody2D landerRigidBody2D;
+
+    private void Awake()
+    {
+        landerRigidBody2D = GetComponent<Rigidbody2D>();
+    }
+
+    private void FixedUpdate()
+    {
+        // Runs at fixed intervals (suited for listening to inputs where we have to hold the buttons)
+        if (Keyboard.current.upArrowKey.isPressed)
+        {
+            float force = 700f;
+            landerRigidBody2D.AddForce(force * transform.up * Time.deltaTime);
+            // Firing up an event for the force
+            OnUpForce?.Invoke(this, EventArgs.Empty);
+        }
+
+        if (Keyboard.current.leftArrowKey.isPressed)
+        {
+            float turnSpeed = +100f;
+            landerRigidBody2D.AddTorque(turnSpeed * Time.deltaTime);
+            // Firing up an event for the force
+            OnLeftForce?.Invoke(this, EventArgs.Empty);
+        }
+
+        if (Keyboard.current.rightArrowKey.isPressed)
+        {
+            float turnSpeed = -100f;
+            landerRigidBody2D.AddTorque(turnSpeed * Time.deltaTime);
+            // Firing up an event for the force
+            OnRightForce?.Invoke(this, EventArgs.Empty);
+        }
+    }
+}
+```
+
+**Using a custom script to handle the visuals and decouple the logic from visuals:** `LanderVisuals`
+```cs
+using UnityEngine;
+
+public class LanderVisuals : MonoBehaviour
+{
+    // Adding references to the thruster particle systems
+    [SerializeField] private ParticleSystem leftThrusterParticleSystem;
+    [SerializeField] private ParticleSystem middleThrusterParticleSystem;
+    [SerializeField] private ParticleSystem rightThrusterParticleSystem;
+
+    private Lander lander;
+
+    private void Awake()
+    {
+        lander = GetComponent<Lander>();
+
+        lander.OnUpForce += Lander_OnUpForce;
+        lander.OnLeftForce += Lander_OnLeftForce;
+        lander.OnRightForce += Lander_OnRightForce;
+        lander.OnBeforeForce += Lander_OnBeforeForce;
+
+        // Set every thruster particle system to false
+        SetEnabledThrusterParticleSystem(leftThrusterParticleSystem, false);
+        SetEnabledThrusterParticleSystem(middleThrusterParticleSystem, false);
+        SetEnabledThrusterParticleSystem(rightThrusterParticleSystem, false);
+    }
+
+    private void Lander_OnUpForce(object sender, System.EventArgs e)
+    {
+        SetEnabledThrusterParticleSystem(leftThrusterParticleSystem, true);
+        SetEnabledThrusterParticleSystem(middleThrusterParticleSystem, true);
+        SetEnabledThrusterParticleSystem(rightThrusterParticleSystem, true);
+    }
+
+    private void Lander_OnLeftForce(object sender, System.EventArgs e)
+    {
+        SetEnabledThrusterParticleSystem(rightThrusterParticleSystem, true);
+    }
+
+    private void Lander_OnRightForce(object sender, System.EventArgs e)
+    {
+        SetEnabledThrusterParticleSystem(leftThrusterParticleSystem, true);
+    }
+
+    private void Lander_OnBeforeForce(object sender, System.EventArgs e)
+    {
+        SetEnabledThrusterParticleSystem(leftThrusterParticleSystem, false);
+        SetEnabledThrusterParticleSystem(middleThrusterParticleSystem, false);
+        SetEnabledThrusterParticleSystem(rightThrusterParticleSystem, false);
+    }
+
+    private void SetEnabledThrusterParticleSystem(ParticleSystem particleSystem, bool enabled)
+    {
+        ParticleSystem.EmissionModule emissionModule = particleSystem.emission;
+        emissionModule.enabled = enabled;
+    }
+}
+```
+# Fuel Pickups
+- [ ] isTrigger on Collider 2D
+- [ ] OnTriggerEnter2D
+
+**Adding a fuel pickup**
+```cs
+// In the lander script
+private void OnTriggerEnter2D(Collider2D collider2D)
+{
+    if (collider2D.gameObject.TryGetComponent(out FuelPickup fuelPickup)) // here FuelPickup is another monobehavior script which is attached to the FuelPickup GameObject in the Unity Editor
+    {
+        float addFuelAmount = 10f;
+        fuelAmount += addFuelAmount;
+    }
+}
+```
+# Game Manger, Singleton
+- A general script for managing general game logic like score calculation, etc. (The `GameManager` is just the name of the script)
+- [ ] Singleton Pattern - a way to access a global reference
+
+**Properties in C Sharp**
+```cs
+public class Lander : MonoBehaviour {
+	public static Lander Instance {get; private set;}
+	
+	private void Awake() {
+		Instance = this;
+	}
+}
+```
+# UI
+- [ ] Canvas (Hierarchy -> Create -> UI -> Canvas)
+- [ ] EventSystem
+- [ ] TextMeshPro (for world text objects) and TextMeshProUGUI (for UI objects) - in `[SerializeField] private TextMeshProUGUI statsTextMesh;` to get an external reference
+- [ ] 

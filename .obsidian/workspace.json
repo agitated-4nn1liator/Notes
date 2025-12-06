@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game Development/Unity/Components/Sprite Shape Controller.md",
+                "file": "Game Development/Unity/Components/Rigidbody 2D.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sprite Shape Controller"
+              "title": "Rigidbody 2D"
             }
           }
         ]
@@ -195,10 +195,13 @@
   },
   "active": "5cacb1e6c1000a43",
   "lastOpenFiles": [
-    "Game Development/Unity/Components/Sprite Shape Controller.md",
-    "Game Development/Unity/Game Objects/Sprite Shapes.md",
+    "Game Development/Unity/Components/Rigidbody 2D.md",
     "Game Development/Unity/Learning Guide And Tools/Suggested Topics.md",
     "Game Development/Unity/Learning Guide And Tools/Advanced Topics.md",
+    "Game Development/Unity/Components/Collider Components.md",
+    "Game Development/Unity/Components/Sprite Shape Controller.md",
+    "Game Development/Unity/Components/Sprite Renderer.md",
+    "Game Development/Unity/Game Objects/Sprite Shapes.md",
     "Game Development/Unity/Render Pipelines.md",
     "Game Development/Unity/Project Structure.md",
     "Game Development/Unity/Prefabs.md",
@@ -207,7 +210,6 @@
     "Game Development/Unity/Game Objects/Global Volume.md",
     "Game Development/Unity/Game Objects/Global Light 2D.md",
     "Game Development/Unity/Components/Sprite Shape Renderer.md",
-    "Game Development/Unity/Components/Sprite Renderer.md",
     "Untitled.base",
     "Game Development/Unity/Game Objects",
     "Game Development/Unity/Post Processing.md",
@@ -238,8 +240,6 @@
     "Game Development/Game Engines/Game_Engines_Assets",
     "Game Development/Game Engines",
     "Untitled.md",
-    "DBMS/SQL/DML (Data Manipulation Language).md",
-    "DBMS/SQL/SQL - Basics.md",
-    "DBMS/SQL/SQL Functions.md"
+    "DBMS/SQL/DML (Data Manipulation Language).md"
   ]
 }
