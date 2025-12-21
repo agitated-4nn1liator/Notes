@@ -744,7 +744,7 @@ The output of the above code will be;
 An unexpected error has occured
 Number greater than 5
 ```
-# [[Arrays in C Sharp]]
+# [[Array Class]]
 * A collection of elements of same data type that are stored in contiguous memory locations.
 * Each element in an array is identified by its index or position within the array, starting from 0.
 * Arrays are declared using the square brackets "[]" after the type name, followed by the array name.
@@ -829,7 +829,7 @@ myArray[0] = new int[2] {1, 2};
 myArray[1] = new int[3] {3, 4, 5};
 myArray[2] = new int[4] {6, 7, 8, 9};
 ```
-![[C Sharp Programming/CSharp_Programming_Assests/jaggedArray.png| center | 200]]
+![[C Sharp Programming/CSharp_Programming_Image_Assests/jaggedArray.png| center | 200]]
 ## Manipulating Arrays
 ### Initializing 1D Arrays
 To initialize an array and assign the elements at the same time, use the following syntax:

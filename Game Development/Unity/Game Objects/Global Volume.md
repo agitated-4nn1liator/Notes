@@ -1,6 +1,6 @@
 - Global Volume is a type of volume in the Universal Render Pipeline (URP) that affects the entire scene uniformly.
 - It is used to apply effects such as lighting, [[Post Processing]] and environmental settings globally, regardless of the camera's location.
-- It is a game object which has 2 components attached to it - [[Transform]] and [[Volume]].
+- It is a game object which has 2 components attached to it - [[Game Development/Unity/Components/Transform]] and [[Volume]].
 
 **What is Global Volume**
 - The global volume has its volume component set to "global" mode, meaning its effects are applied to everywhere in the scene.

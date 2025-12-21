@@ -17,14 +17,14 @@
 - [x] Sprite renderer
 - [x] Rigid body component and rigid body 2d (also its different properties - refer to Unity editor)
 - [x] RigidBody2D properties - Simulated, Mass, Linear Damping (friction), angular damping (rotation friction), gravity scale, interpolate
-- [ ] Collider components (such as box collider, polygon collider, etc)
+- [x] Collider components (such as box collider, polygon collider, etc)
 
 # C-Sharp
-- [ ] Update and Start methods
-- [ ] Awake method and other methods also included while inheriting the MonoBehaviour class and their execution order
-- [ ] FixedUpdate method - runs on fixed interval (Edit -> Project Settings -> Time (timestamp unit is seconds))
-- [ ] Listening to player inputs (input manager (old), input system package (new)) (Edit -> Project Settings -> Player -> Other settings -> Configuration -> Active Input handling)
-- [ ] Keyboard class (UnityEngine.InputSystem)
+- [x] Update and Start methods
+- [x] Awake method and other methods also included while inheriting the MonoBehaviour class and their execution order
+- [x] FixedUpdate method - runs on fixed interval (Edit -> Project Settings -> Time (timestamp unit is seconds))
+- [x] Listening to player inputs (input manager (old), input system package (new)) (Edit -> Project Settings -> Player -> Other settings -> Configuration -> Active Input handling)
+- [x] Keyboard class (UnityEngine.InputSystem)
 ## Player Inputs
 - checking if up arrow key is pressed using input system package
 ```cs
@@ -56,40 +56,40 @@ public class Lander : MonoBehaviour
 }
 ```
 ## Adding Forces and Vectors
-- [ ] `landerRigidBody2D.AddForce(new Vector2(0, 1));` (moves based on the global vectors) (check the vector class of csharp)
-- [ ] `landerRigidBody2D.AddForce(transform.up);` (moved based on the rotation of the global object - parent of the sprite)
-- [ ] `landerRigidBody2D.AddForce(transform.up * Time.deltaTime);` - adding the time factor to the equation makes the movement dependent on the time between each frames. This disregards the frame rate at which the game is running. Although if the force is applied within the FixedUpdate method, we technically don't need it as the update will happen every fixed interval but it is recommended to include it in order to avoid any weird behavior. However, if we are updating in the update method, the Time.deltaTime is a must.
-- [ ] To add rotation, we use AddTorque - `landerRigidBody2D.AddTorque(+5 * Time.deltaTime);` - we multiply with positive value to rotate left and negative to rotate right
+- [x] `landerRigidBody2D.AddForce(new Vector2(0, 1));` (moves based on the global vectors) (check the Vector2 struct of csharp)
+- [x] `landerRigidBody2D.AddForce(transform.up);` (moved based on the rotation of the global object - parent of the sprite)
+- [x] `landerRigidBody2D.AddForce(transform.up * Time.deltaTime);` - adding the time factor to the equation makes the movement dependent on the time between each frames. This disregards the frame rate at which the game is running. Although if the force is applied within the FixedUpdate method, we technically don't need it as the update will happen every fixed interval but it is recommended to include it in order to avoid any weird behavior. However, if we are updating in the update method, the Time.deltaTime is a must.
+- [x] To add rotation, we use AddTorque - `landerRigidBody2D.AddTorque(+5 * Time.deltaTime);` - we multiply with positive value to rotate left and negative to rotate right
 # Cinemachine
 - After we've added the cinemachine package to the project, we can't directly modify the camera settings because cinemachine will be controlling it. Any changes will have to be made to the cinemachine itself.
 - Adding cinemachine (window -> package management -> package manager -> unity registry -> cinemachine)
 ## Camera Settings
-- [ ] Orthographic size
-- [ ] Following the player with the camera (Inspector view of cinemachine -> procedural components -> position control -> position composer) This will add a new component asking that camera needs to follow a target (Lens -> tracking target -> set to the player GameObject)
-- [ ] Dead zones 
-- [ ] Game view guides
+- [x] Orthographic size
+- [x] Following the player with the camera (Inspector view of cinemachine -> procedural components -> position control -> position composer) This will add a new component asking that camera needs to follow a target (Lens -> tracking target -> set to the player GameObject)
+- [x] Dead zones 
+- [x] Game view guides
 # 2D sorting order
 - Since the 2d camera uses the orthographic mode to render objects, the objects are rendered in layer.
 - We can add multiple layers using the additional settings of the sprites in inspector window (additional settings -> sorting layer -> add sorting layer) - we can also adjust the order of sorting layers in layers tab which are sorted from top to bottom. Top one will be in the back and bottom one will be in the front
 - We can also define the order of sprites on the same layer. lower order will be in the back while higher order in the front
 # Testing when collision happens (Landing detection)
-- [ ] OnCollision methods
-- [ ] For angular collision decision making, we can use the dot product (0 degrees -> 1, 45 degrees -> 0.5, 90 deg -> 0, 180 deg -> -1)
-- [ ] To check the dot products of the various angles, we can use the following code
+- [x] OnCollision methods
+- [x] For angular collision decision making, we can use the dot product (0 degrees -> 1, 45 degrees -> 0.5, 90 deg -> 0, 180 deg -> -1)
+- [x] To check the dot products of the various angles, we can use the following code
 ```cs
 Debug.Log(Vector2.Dot(new Vector2(0, 1), new Vector2(0, 1))); // same direction (0 degrees)
 Debug.Log(Vector2.Dot(new Vector2(0, 1), new Vector2(0.5f, 0.5f))); // 45 degrees angle
 Debug.Log(Vector2.Dot(new Vector2(0, 1), new Vector2(1, 0))); // perpendicular
 Debug.Log(Vector2.Dot(new Vector2(0, 1), new Vector2(0, -1))); // opposite (180 degrees)
 ```
-- [ ] Global vectors (Vector2.up) and local vector (transform.up)
+- [x] Global vectors (Vector2.up) and local vector (transform.up)
 # Landing Pad (differentiating between terrain and landing pad)
 ## CSahrp
 - [ ] Not using strings to identify the objects. Use classes.
 - [ ] Keywords - ref, out, in
 
 ```cs
-if(collision2d.gameObject.TryGetComponent(out LandingPad landingPad))
+if(!collision2d.gameObject.TryGetComponent(out LandingPad landingPad))
  {
      Debug.Log("Crashed on the terrain!");
      return;
@@ -600,7 +600,7 @@ public class GameManager : MonoBehaviour
 # Input System Refactoring, Gamepad
 - [ ] [Input System Package - Code Monkey tutorial](https://www.youtube.com/watch?v=Yjee_e4fICc)
 - [ ] Input Actions (creating new input actions Assets->Right Click->Create->Input Actions)
-- [ ] Input actions editor - action maps, action and action properties (Different action maps can be created for different purposes, for example in a game with complex input systems, we can have a walking action map, a driving action map, a shooting action map, etc.)
+- [ ] [[Input Actions Editor]] - action maps, action and action properties (Different action maps can be created for different purposes, for example in a game with complex input systems, we can have a walking action map, a driving action map, a shooting action map, etc.)
 - [ ] After saving the actions -> Generate C# class and Apply
 
 **After the C# class is generated, open it in the code editor to view its contents. There will be a struct within the script that contains the actions defined in the action editor**

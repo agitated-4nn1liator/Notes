@@ -92,9 +92,10 @@ public class LandingPad : MonoBehaviour
 | `Reset`                                | Reset a component to default values.                                                                                                                                                                                                                     |
 | `Start`                                | Start is called on the frame when a script is enabled just before any of the Update methods are called the first time.                                                                                                                                   |
 | `Update`                               | Update is called every frame, if the MonoBehaviour is enabled.                                                                                                                                                                                           |
-# `MonoBehaviour.Awake()`
+# Important Methods of a `MonoBehaviour`
+## `MonoBehaviour.Awake()`
 `Awake()` is called when loading an instance of the script component.
-- Use `Awake` to initialize variables or states before the application starts or setting up references between components.
+- Use `Awake` to initialize variables or states before the application starts or for setting up references between components.
 - `Awake` is called only once during the lifetime of the script instance.
 - Script's lifetime lasts until the scene that contains it is unloaded.
 - If the scene is loaded again, unity loads the script instance again and the `Awake` method is called.
@@ -106,14 +107,17 @@ Unity calls `Awake` if the following conditions are met:
 
 > Unity calls `Awake` regardless of the value of `Behaviour.enabled` for the script component itself, as long as the other conditions are met.
 > It is always executed before the `MonoBehaviour.Start()`
-# `MonoBehaviour.Start()`
+> Use the Awake method to set up internal references (fields that are attached to the script itself).
+## `MonoBehaviour.Start()`
 - It is called just before the first frame update only if the script instance is enabled.
 - It is typically used for initialization that depends on other objects' valid states in the scene, since it runs after all Awake calls have been made.
-# `MonoBehaviour.Update()`
+
+> Use the Start method to set up external references.
+## `MonoBehaviour.Update()`
 - Update runs once per frame.
 - It can be used to handle user input, animations, or operations that need to be checked continuously throughout the game.
 - If the `MonoBehaviour` or the script is disabled, then Update won't run.
-# `MonoBehaviour.FixedUpdate()`
+## `MonoBehaviour.FixedUpdate()`
 - `FixedUpdate` is called at regular intervals, regardless of the frames.
 - It is designed for physics calculations and operations.
 - If the movement heavily relies on physics, then `FixedUpdate` can also be used to handle user inputs instead of the `Update` method.
@@ -124,6 +128,13 @@ Navigate to `Edit -> Project Settings -> Time`.
 Change the fixed timestamp value to the desired value.
 
 > 0.02 value means there'll be 50 fixed updates per second and a value of 0.01 means there'll be 100 fixed updates per second.
-# `MonoBehaviour.LateUpdate()`
+## `MonoBehaviour.LateUpdate()`
 - `LateUpdate` is called after all update methods have been called on that frame.
 - This method is suitable for camera movements or actions that occurred earlier in the frame, ensuring changes are reflected correctly.
+## Execution Order
+- `Awake`: Called when the script instance is loaded, before Start method. It is typically used for initializations that need to happen before anything else.
+- `Start`: Called before the first frame update, but only if the script is enabled. It is used for initializations that depend on other scripts or objects being initialized.
+- `FixedUpdate`: Called at a fixed interval, independent of the frame rate. It is mainly used for physics calculations and in called before Update in each frame.
+- `Update`: Called once per frame. It is used for regular game logic, movement, and input handling.
+- `LateUpdate`: Called after all Update methods have been executed. It is often used for camera or follow logic that needs to happen after everything else has updated.
+
