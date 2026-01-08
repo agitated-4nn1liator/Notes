@@ -20,6 +20,7 @@ Unity's Collision callback methods detect physical interactions between `GameObj
 - Fires on `GameObjects` hit by `ParticleSystem` collisions (requires Collider, no [[Rigidbody]] needed).
 - It takes in the parameter `ParticleCollisionEvent array` for hit points and velocities; suited for particle effects like explosions damaging targets.
 # `Collision2D`
+#ScriptingAPI 
 - This class represents the details returned by 2D Physics callback methods discussed above.
 - It details which `Collider2D` and `Rigidbody2D` pairs are involved in collision as well as contact points where the `Collider2D` meet.
 - Note that during the `OnColliderExit2D`, there are no contacts to be retrieved.

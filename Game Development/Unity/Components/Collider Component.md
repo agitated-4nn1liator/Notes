@@ -1,6 +1,7 @@
 ---
 
 ---
+#ScriptingAPI 
 Collider components are used to detect collisions and triggers in both 2D and 3D physics simulations.
 
 **Common Properties of 3D Colliders provided by Unity:**

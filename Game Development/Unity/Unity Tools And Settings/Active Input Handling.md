@@ -14,8 +14,8 @@ Edit -> Project Settings -> Player -> Configuration Section -> Active Input Hand
 **Input System Package (new)**
 - The Input System is a modern, extensible input solution that comes as a package.
 - It uses action maps, bindings, and events, allowing for more complex and flexible input handling.
-- You define actions and bind them to various controls in the [[Input Actions Editor]].
-- Input is accessed via the [[Player Input]] component and event-driven callbacks (e.g., `action.performed`), making it more suitable for complex games and cross-platform support.
+- You define actions and bind them to various controls in the [[Input Actions]] Editor.
+- Input is accessed via the [[Game Development/Unity/Components/Player Input]] component and event-driven callbacks (e.g., `action.performed`), making it more suitable for complex games and cross-platform support.
 
 **Both (Hybrid mode)**
 - You can enable both systems, but Unity warns about conflicts and potential errors.

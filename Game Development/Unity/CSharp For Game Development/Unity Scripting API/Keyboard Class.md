@@ -1,3 +1,4 @@
+#ScriptingAPI 
 **Namespace:** `UnityEngine.InputSystem`
 **Syntax:** `[Preserve] public class Keyboard : InputDevice, ITextInputReceiver`
 

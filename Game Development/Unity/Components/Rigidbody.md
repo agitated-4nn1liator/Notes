@@ -35,6 +35,7 @@
 > The documentation for the `Rigidbody` in the Scripting API is available on [this page](https://docs.unity3d.com/ScriptReference/Rigidbody.html). Refer to the documentation to learn about the properties and methods of the `Rigidbody` class.
 
 # `Rigidbody` Script
+#ScriptingAPI
 **To get the Rigidbody2D component from the attached Game Object, we can use:**
 ```csharp
 using System;
