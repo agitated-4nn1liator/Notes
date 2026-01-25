@@ -1,5 +1,5 @@
-- [ ] Static and Animated Sprites
-- Sprite sheets
+- [x] Static and Animated Sprites
+- [x] Sprite sheets
 - Keyframes
 - [ ] World Space and world space units in Unity
 # Unity

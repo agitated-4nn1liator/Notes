@@ -1,48 +1,3 @@
-**Source Article:** https://www.guru99.com/c-sharp-tutorial.html
-# Fundamentals
-* An object-oriented programming language developed by Microsoft.
-* It runs on .NET Framework.
-* It is a general purpose high-level programming language which supports multiple [[Programming Paradigms]].
-* It is approved as a standard by ECMA(European Computer Manufacturers Association) and ISO(International Organization for Standardization.
-* It is designed for CLI([[Common Language Infrastructure]]).
-* It has a huge community support. You can refer to Stack Overflow, `Github`, etc.
-* It is used to develop web apps, desktop apps, mobile apps, games and much more.
-* It is intended for use in developing software components suitable for deployment in distributed environments.
-## Features of C-sharp
-* Simple
-* Fast Speed
-* Object-oriented
-* Type Safe
-* Modern Programming Language
-* Rich Library
-* Scalable
-* Interoperability, providing a way to preserve and take advantage of existing investments in unmanaged code.
-# Version History
-* C# was first introduced with .NET Framework 1.0 in 2002 and evolved much since then.
-* Each new version of C# has built on the previous version.
-* It added new features and improvements to the language.
-* Developers can choose the version of C# to use based on the requirements of their application and the features they need.
-
-| **Version** | **Date** | **.NET**               | **Visual Studio** |
-| ----------- | -------- | ---------------------- | ----------------- |
-| C# 1.0      | Jan 2002 | .NET Framework 1.0     | VS .NET 2002      |
-| C# 2.0      | Nov 2005 | .NET Framework 2.0     | VS 2005           |
-| C# 3.0      | Nov 2007 | .NET Framework 3.0/3.5 | VS 2008           |
-| C# 4.0      | Apr 2010 | .NET Framework 4.0     | VS 2008           |
-| C# 5.0      | Aug 2012 | .NET Framework 4.5     | VS 2012/2013      |
-| C# 6.0      | Jul 2015 | .NET Framework 4.6     | VS 2013/2015      |
-| C# 7.0      | Nov 2017 | .NET Core 2.0          | VS 2017           |
-| C# 8.0      | Sep 2019 | .NET Core 3.0          | VS 2019           |
-| C# 9.0      | Nov 2020 | .NET 5.0               | VS 2019           |
-| C# 10.0     | Nov 2021 | .NET 6.0               | VS 2022           |
-| C# 11.0     | Nov 2022 | .NET 7                 | VS 2022           |
-# C# Code Execution
-![[C Sharp Code Execution.png | center | 700]]
-The core syntax of the C# language is similar to that of other C-style languages such as C, C++ and JAVA.
-* Semicolons (;) are used to denote the end of a statement.
-* Curly brackets, {}, are used to group statements. Statements are commonly grouped into methods, methods into classes and classes into namespaces.
-* Variables are assigned using an equals sign(=), but compared using two equals sign(`==`).
-* Square brackets ,`[]`, are used with arrays, both to declare them and to get a value at a given index in one of them.
 # Variables
 Variables are identifiers associated with values. They are declared by writing the variable's type and name, and are optionally initialized in the same statement.
 * A variable is a named storage location in computer memory that holds a value.
@@ -129,7 +84,6 @@ The output of the above code will be:
 68
 ```
 The type of the `demoVariable` will be `int`. And after we assign the character `D` to the variable, it is implicitly converted from `char` to `int` and hence the output is `68`.
-
 ## Raw String Literals
 * Raw string literals are a new feature introduced in C# 11.
 * It provides a more convenient way to write strings containing special characters, multiple lines, or structured text formats like JSON, XML, or regular expressions.
@@ -216,7 +170,6 @@ This is a demoString with value 0
 **Embedding Expressions:**
 * You can embed any valid C# expression within '{}' braces of an interpolated string.
 * the expression will be evaluated and its result will be converted to a string and inserted into the final output string.
-
 ### Structure of an interpolated string
 `{<interpolationExpression>[,<alignment>][:<formatString>]}`
 
