@@ -90,6 +90,52 @@ Console.WriteLine(@"C:\Users\Docs\File.txt");  // Outputs exactly as written
 Console.WriteLine(@"Line1\nLine2");            // \n prints literally, not as newline
 Console.WriteLine(@"He said ""Hello""");       // "" escapes quotes
 ```
+## Raw String Literals
+* Raw string literals are a new feature introduced in C# 11.
+* It provides a more convenient way to write strings containing special characters, multiple lines, or structured text formats like JSON, XML, or regular expressions.
+
+**Syntax:**
+* Raw string literals start and end with at least three double quote characters (""").
+* The string can contain any character including newlines, quotes, backslashes, and braces, without needing to escape them.
+
+**Single-line vs multi-line:**
+* Single line raw string literals require their opening and closing quotes on the same line.
+* Multi-line string literals need the opening and closing quotes on their own lines.
+
+**Indentation:**
+* In multi-line raw string literals, any white space from the left of the closing quotes is removed from all lines of the string.
+* Whitespace following the opening quote is ignored.
+
+**Embedding quotes:**
+* To embed triple quotes (""") within the raw string, you can use four quotes("""") to start and end the sequence.
+
+**Interpolation:**
+* Raw string literals support string interpolation using the `$$` prefix.
+* The number of `$` symbols determines how many consecutive '{' and '}' braces are required to denote an interpolation.
+
+**For example:**
+```C#
+string name = "demoName";
+int age = 10;
+string address = "demoAddress";
+
+string json = $$"""
+name = {{name}},
+age = {{age}}, 
+address = {{address}}
+""";
+
+Console.WriteLine(json);
+```
+The output of the above code is:
+```Shell
+name = demoName,
+age = 10,
+address = demoAddress
+```
+>[!Note]
+>In this case, since we used two `$` symbols to denote the string interpolation, we needed two consecutive "{{ }}" braces to indicate the interpolating expression.
+
 # List
 [Official Documentation](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-10.0)
 **Namespace:** `Systems.Collections.Generic`

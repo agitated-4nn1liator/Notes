@@ -1,0 +1,27 @@
+- **Move word by word:** `Ctrl + Arrow left/right`
+- **Go to line beginning or end:** `Home/End`
+- **Move vertically 6 lines:** `Ctrl = Arrow up/down` (Use `VCmd` extension for this)
+- **Go to file beginning or end:** `Ctrl + home/end`
+- **Move between symbol usage:** `Ctrl + Shift + up/down`
+- **Code/Class search:** `Ctrl + ,`
+- **Go to definition:** `F12`
+- **Find all references:** `Shift + F12`
+- **Rename symbol:** `Ctrl + R + R`
+- **Go to last open file:** `Ctrl + tab`
+- **Select any open file:** `Ctrl + tab + up/down`
+- **Cut entire line:** `Ctrl + X`
+- **Duplicate line:** `Ctrl + D`
+- **Copy paste history:** `Ctrl + Shift + V`
+- **Select whole word:** `Ctrl + LMB`
+- **Select multiple lines:** `Shift + Alt + up/down`
+- **Auto write event listener:** `+= tab`
+- **Find:** `Ctrl + F`
+- **Go to next find:** `F3`
+- **Go to previous find:** `Shift F3`
+- **Comment/Uncomment line/lines:** `Ctrl + /`
+- **Extract method:** `Ctrl + R + M`
+- **Go to line:** `Ctrl + G`
+- **Undo:** `Ctrl + Z`
+- **Redo:** `Ctrl + Y`
+- **Switch window:** `Alt + tab`
+- **Auto complete:** `type something and press Enter or tab`

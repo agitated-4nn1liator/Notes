@@ -90,6 +90,23 @@ void Method() {
 }
 ```
 # Primitive Data Types
+* Data types specify the type of data that a valid C# variable can hold.
+* C# is a strongly and statically typed language. (See [[Type Systems]]).
+* It means we must declare the type of a variable that indicates the kind of values the variable is going to store, such as integer, float, decimal, text, etc.
+
+C# has a unified type system. This unified type system is called Common Type System(CTS). 
+* A unified type system implies that all types, including primitives such as integers, are subclasses of `System.Object` class.
+* For example, every type inherits a `ToString()` method.
+* CTS separates data types into two categories:
+	* Reference types: They store a reference (memory address) to the actual data, which is stored elsewhere in the memory.
+		* When a reference type variable is assigned to another variable, both refer to the same memory address.
+		* They are stored on the heap.
+		* Includes classes, interfaces, delegates, strings, and arrays.
+		* Changing the data through one variable affects the other.
+	* Value types: They contain the data values within their own memory space. When the value type is assigned to another variable or passed as a method parameter, a copy of the value is created. 
+		* They are stored on the stack.
+		* Includes built-int types like int, bool, char, double, etc.
+		* Changing the value in one variable does not affect the other.
 ## Integer Types
 These handle whole numbers with varying sizes and signed/unsigned options.
 - `sbyte`: 8-bit signed (-128 to 127)
@@ -202,6 +219,60 @@ string text = Convert.ToString(42);   // int → "42"
 - **Numbers**: `ToInt32()`, `ToDouble()`, `ToDecimal()`—parse strings or convert primitives.
 - `ToString()`: Converts any type to string representation.
 - **Special**: `ToBoolean(0)` returns `false`; non-zero returns.
+# Operators in `C#` 
+* Operators are symbols that are used to perform operations on operands.
+* Operands may be variables and/or constants.
+* Operators are used to manipulate variables and values in a program.
+* C# supports a number of operators that are classified based on the the type of operations they perform.
+## Types of operators
+### Unary operators
+* They require only one operand.
+* **For example;** `++` and `--`.
+### Binary operators
+* They require two operands.
+* Typically, you can overload these operators, that is, specify the operator behavior for operands of the user-defined type.
+
+Binary operators include:
+1. **Arithmetic operators:** `+`, `-`, `*`, `/`, `%`.
+	* They are used to perform arithmetic operations with numeric operands.
+2. **Relational operators:** `<`, `<=`, `>`, `>=`, `==`, `!=`.
+	* They are used to compare numeric operands.
+3. **Logical operators:** `&&`, `||`, `!`.
+	* They are used to perform logical operation with `boolean` operands.
+4. **Bitwise operators:** `&`, `|`, `<<`, `>>`, `^`.
+	* They perform bitwise or shift operations on the operands of integral types.
+5. **Assignment operators:** `=`, `+=`, `-=`, `*=`, `%=`.
+	* They are used to check for the equality within their operands.
+### Ternary operator
+* It is the conditional operator.
+* `?:`
+## Operator Precedence
+* Operator precedence and associativity determine the order in which the operations in an expression are performed.
+* You can use parentheses, (), to change the order of evaluation imposed by operator precedence and associativity.
+* In an expression with multiple operators, the operators with higher precedence are evaluated before the operator with lower precedence.
+
+The following table lists the C# operators starting with the highest precedence to the lowest.
+> The operators within the same row have the same precedence.
+
+| **Operators**                                                                                                                                                                                            | **Category or Name**                         |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| Member access operator(.), invocation operation `()`, Index operator `[]`, Post-Increment and post-decrement operators, `new`, `typeof`, `default`, `nameof`, `delegate`, `sizeof`, `stackalloc`, `x->y` | Primary                                      |
+| `+x`, `-x`, `!x`, `++x`, `--x`, `^x`, `await`, `&x`, `true`, `false`                                                                                                                                     | Unary operator                               |
+| `x..y`                                                                                                                                                                                                   | Range operator                               |
+| `switch`, `with`                                                                                                                                                                                         | switch and with expressions                  |
+| `x*y`, `x/y`, `x%y`                                                                                                                                                                                      | Multiplicative                               |
+| `x+y`, `x-y`                                                                                                                                                                                             | Additive                                     |
+| `<<`, `>>`, `>>>`                                                                                                                                                                                        | Shift opeartors                              |
+| `<`, `>`, `<=`, `>=`, `is`, `as`                                                                                                                                                                         | Relational and type testing                  |
+| `==`, `!=`                                                                                                                                                                                               | Equality                                     |
+| `&`                                                                                                                                                                                                      | Booloean logical AND and Bitwise Logical AND |
+| `^`                                                                                                                                                                                                      | Boolean logical XOR and Bitwise logical XOR  |
+| \|                                                                                                                                                                                                       | Booloean logical OR and Bitwise logical OR   |
+| `&&`                                                                                                                                                                                                     | Conditional AND                              |
+| \|\|                                                                                                                                                                                                     | Conditional OR                               |
+| `x??y`                                                                                                                                                                                                   | Null-coalescing operator                     |
+| `c?t:f`                                                                                                                                                                                                  | Conditional operator                         |
+| `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `&=`, \|=, `^=`, `<<=`, `>>=`, `>>>=`, `=>`                                                                                                                           | Assignment and Lambda declarations           |
 # Conditional Statements
 ## If-Else Statements
 If-else statements in C# control program flow by executing code blocks based on whether a condition evaluates to true or false.
@@ -342,36 +413,5 @@ int[] numbers = {1, 2, 3};
 foreach (int num in numbers)
 {
     Console.WriteLine(num);
-}
-```
-# Naming Rules
-```C#
-public class MyCodeStyle : MonoBehaviour {
-	// Constants: UpperCase SnakeCase
-	public const int CONSTANT_FIELD = 56;
-	
-	// Properties: Pascal Case
-	public static MyCodeStyle Instance { get; private set; }
-	
-	// Events: Pascal Case
-	public event EventHandler OnSomethingHappened;
-	
-	//Fields: camelCase
-	private float memeberVariable;
-	
-	// Function Names: Pascal Case
-	private void Awake() {
-		Instance = this;
-		DoSomething(10f);
-	}
-	
-	//Function Params: camelCase
-	private void DoSomething(float time) {
-		// Do Something
-		memberVariable = time + Time.deltaTime;
-		if(memberVariable > 0) {
-			// Do something else...
-		}
-	}
 }
 ```
