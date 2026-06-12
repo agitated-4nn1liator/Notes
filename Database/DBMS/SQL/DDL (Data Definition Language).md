@@ -149,6 +149,18 @@ CREATE TABLE Orders (
 	order_id INT PRIMARY KEY
 );
 ```
+
+**Adding primary key after the table has been created**
+```sql
+ALTER TABLE persons
+ADD PRIMARY KEY (id);
+```
+
+**Removing primary key from an existing table**
+```sql
+ALTER TABLE persons
+DROP PRIMARY KEY;
+```
 ### FOREIGN KEY
 Ensures that the value in a column matches a value from another table, maintaining referential integrity between tables.
 **For example:**
@@ -157,6 +169,29 @@ CREATE TABLE Orders (
 	customer_id INT REFERENCES Customers(id)
 );
 ```
+
+Another way to define foreign key constraint while creating the table is as follows:
+```sql
+CREATE TABLE Orders (
+    customer_id INT,
+    FOREIGN KEY (customer_id) REFERENCES Customers(id)
+);
+```
+
+**Adding Foreign Key after the table has been created**
+```sql
+ALTER TABLE Orders
+ADD CONSTRAINT FK_CustomerId
+FOREIGN KEY (customer_id) REFERENCES Customers(id);
+```
+
+**Removing a Foreign Key from an existing table**
+```sql
+ALTER TABLE Orders
+DROP CONSTRAINT FK_CustomerId
+DROP INDEX FK_CustomerId;
+```
+where, `FK_CustomerId` is the constraint name.
 ### CHECK
 Makes sure data in a column satisfies a specific condition.
 **For example:**
@@ -189,6 +224,17 @@ ALTER TABLE developers
 ADD `role` VARCHAR(20);
 -- Since role is a keyword in sql, we need to use backticks to escape it.
 ```
+
+**Adding Column After a Specific Column**
+In `MySQL` we can add a column after a specific column using the `AFTER` keyword.
+**For example:**
+```sql
+ALTER TABLE developers
+ADD COLUMN experience INT AFTER `role`;
+```
+- However, `PostgreSQL`, SQL Server, and Oracle does not support `AFTER` keyword.
+- Adding a column always appends the column at the end of the table.
+- To add a column after a specific column, you have to recreate the table with the desired column order, or use `SELECT` query to control the display order instead.
 ## Drop Columns
 Removes the specified column from the table permanently. All data within the columns will be removed as well.
 **For example:**
@@ -219,11 +265,28 @@ ALTER COLUMN last_name VARCHAR(200) NOT NULL;
 -- This syntax is valid for Microsoft SQL server or PostgreSQL
 ```
 ## Rename Columns
-Changes the name of the column while preserving its data.
-**For example:**
+To rename a column, we have to use the `ALTER TABLE` command. The exact syntax depends on the database system (`MySQL`, `PostgreSQL`, SQL Server, Oracle, etc.).
+
+**`MySQL` / `MariaDB`**
 ```sql
 ALTER TABLE developers
-RENAME COLUMN `role` TO job_role;
+CHANGE COLUMN `roles` job_roles VARCHAR(50);
+```
+> It is important to specify to the data type of the column while renaming.
+
+**`PostgreSQL`**
+```sql
+ALTER TABLE developers
+RENAME COLUMN `roles` TO job_roles;
+```
+**SQL Server**
+```sql
+EXEC sp_rename 'developers.`roles`', 'job_roles', 'COLUMN';
+```
+**Oracle**
+```sql
+ALTER TABLE developers
+RENAME COLUMN `roles` TO job_roles;
 ```
 ## Add Constraints
 Adds rules for the data in a column (such as `NOT NULL` or `UNIQUE`).
