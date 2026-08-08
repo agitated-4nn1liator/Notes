@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c076a0ca62c5cac9",
+        "id": "3ed4a605fbedaf38",
         "type": "tabs",
         "children": [
           {
-            "id": "dc199e89d3148b0e",
+            "id": "7eeec835a063a8f5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Game Development/Unity/Learning Guide And Tools/Advanced Topics.md",
+                "file": "JAVA/Java Core Concepts/String Constant Pool.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Advanced Topics"
+              "title": "String Constant Pool"
             }
           }
         ]
@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -165,53 +165,53 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "dc199e89d3148b0e",
+  "active": "21431698758637fb",
   "lastOpenFiles": [
-    "Game Development/Unity/Learning Guide And Tools/Unity Assets.md",
-    "Game Development/Unity/Learning Guide And Tools/Advanced Topics.md",
-    "Game Development/Unity/Project Structure.md",
-    "Game Development/Unity/Post Processing.md",
-    "Game Development/Unity/MonoBehaviour.md",
-    "Game Development/Unity/Game Objects.md",
-    "Game Development/Unity/Components.md",
-    "Game Development/Unity/CSharp For Game Development/C-Sharp Attributes.md",
-    "Game Development/Unity/Components/On-Screen Controls.md",
-    "Game Development/Unity/Components/Collider Component.md",
-    "Game Development/Unity/Components/Cinemachine Position Composer.md",
-    "Game Development/Unity/Components/Cinemachine Camera.md",
-    "Game Development/Unity/2D Development/2D Sorting Order.md",
-    "Game Development/Game Patterns And Mechanics/State Machine.md",
-    "Game Development/Game Patterns And Mechanics/Singleton Pattern.md",
-    "C Sharp Programming/C Sharp Basics/OOP in CSharp.md",
-    "C Sharp Programming/C Sharp Basics/Introduction To CSharp.md",
-    "C Sharp Programming/C Sharp Basics/First C-Sharp Program.md",
-    "C Sharp Programming/C Sharp Basics/CSharp Basics.md",
-    "C Sharp Programming/C Sharp Basics/Complex Data Types In CSharp.md",
-    "C Sharp Programming/C Sharp Basics/Common Errors.md",
-    "Database/DBMS/SQL/SQL Functions/Date Time Functions.md",
-    "Database/DBMS/SQL/Subqueries.md",
-    "Database/DBMS/SQL/Joins.md",
+    "JAVA/Object Oriented Programming in JAVA.md",
+    "JAVA/Java Core Concepts/Method Reference Operator.md",
+    "JAVA/Java Core Concepts/Memory Allocation In Java.md",
+    "JAVA/Java Core Concepts/Lexicographical Comparison of Strings.md",
+    "JAVA/Java Core Concepts/Exception Handling in JAVA.md",
+    "JAVA/Java Core Concepts/Composition Over Inheritance.md",
+    "JAVA/Java Core Concepts/Annotations In JAVA.md",
+    "JAVA/Java Core Concepts/String Constant Pool.md",
+    "JAVA/Java Core Concepts",
+    "JAVA/Useful Java Classes/String Builder.md",
+    "JAVA/Useful Java Classes/Optional Class.md",
+    "JAVA/Java Core Concepts/Keywords - Java.md",
+    "JAVA/Java Core Concepts/Call Stack.md",
+    "JAVA/Useful Java Classes/Anonymous Classes.md",
+    "JAVA/Data Structures in Java/Strings in JAVA.md",
+    "JAVA/Useful Java Classes",
+    "JAVA/Useful Java Classes/String Buffer Class in JAVA.md",
+    "JAVA/Java Frameworks And Interfaces/Streams API.md",
+    "JAVA/Data Structures in Java/Stack.md",
+    "JAVA/Data Structures in Java/Queue.md",
+    "JAVA/Data Structures in Java/Priority Queue.md",
+    "JAVA/Data Structures in Java/Map.md",
+    "JAVA/Java Core Concepts/Lambda Expressions in JAVA.md",
+    "JAVA/Data Structures in Java/Linked List.md",
+    "JAVA/Useful Java Classes/Integer Class in JAVA.md",
+    "JAVA/Java Core Concepts/Hashing in JAVA.md",
+    "JAVA/Java Frameworks And Interfaces/Functional Interfaces.md",
+    "JAVA/Data Structures in Java/Enum Types.md",
+    "JAVA/Java Frameworks And Interfaces",
+    "JAVA/Data Structures in Java",
+    "Game Development/Unity/Unity_Image_Assets/InputActionsEditor.png",
     "Database/DBMS/DBMS_Assets/cross_join.png",
     "Database/DBMS/DBMS_Assets/Unconfirmed 41254.crdownload",
-    "Database/DBMS/Relational Database Design/Normalization.md",
-    "Database/DBMS/SQL/SQL Concepts/SQL Joins.md",
     "Database/DBMS/DBMS_Assets/SQL_Assests/inner_join.png",
     "Database/DBMS/DBMS_Assets/SQL_Assests/Unconfirmed 636140.crdownload",
     "Database/Data Warehousing/Data Warehousing Tools/Informatica Powercenter",
     "Database/Data Warehousing/Data Warehousing Tools",
     "Database/Data Warehousing/Data Warehousing Concepts",
     "Database/DBMS/SQL/SQL Concepts",
-    "JAVA/JUnit Testing",
-    "Database/DBMS/Relational Database Design",
-    "Database/DBMS/PL SQL",
     "Database/DBMS/DBMS_Assets/Full_Join.png",
     "Database/DBMS/DBMS_Assets/Right_join.png",
     "Database/DBMS/DBMS_Assets/Left_Join.png",
     "Database/DBMS/DBMS_Assets/inner_join.png",
-    "Database/DBMS/SQL/SQL Functions",
     "Database/Data Warehousing/Data Warehousing Concepts/Data_Warehousing_Assets/branching_primary_and_foreighn_keys.png",
     "Database/Data Warehousing/Data_Warehousing_Assets/Screenshot 2026-02-21 134123.png",
-    "Database/Data Warehousing/Data Warehousing Concepts/Data_Warehousing_Assets/snowflake_hierarchy_with_branching.png",
-    "Database/Data Warehousing/Data_Warehousing_Assets/Screenshot 2026-02-21 133428.png"
+    "Database/Data Warehousing/Data Warehousing Concepts/Data_Warehousing_Assets/snowflake_hierarchy_with_branching.png"
   ]
 }

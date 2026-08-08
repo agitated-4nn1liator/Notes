@@ -33,7 +33,7 @@ public class UIText : MonoBehaviour {
 }
 ```
 # Key Properties for Modification
-- `.text`: Set/get text content
+- `.text`: Set / get text content
 - `.fontSize`: Adjust size
 - `.color`, `.alpha`: Color and transparency
 - `.fontMaterial`: Custom shaders/effects

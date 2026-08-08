@@ -18,7 +18,7 @@ java.util.Queue
 **All known implementing classes:**
 - `AbstractQueue`
 - `ArrayBlockingQueue`
-- [[JAVA/ArrayDeque]]
+- [[ArrayDeque]]
 - `ConcurrentLinkedDeque`
 - `ConcurrentLinkedQueue`
 - `DelayQueue`

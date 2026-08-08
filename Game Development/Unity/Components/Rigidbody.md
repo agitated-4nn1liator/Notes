@@ -2,6 +2,12 @@
 - They allow objects to respond to forces like gravity, collisions and external impulses, resulting in realistic movements and interactions.
 - Unity provides 2 types of `Rigidbody` components - `Rigidbody` and `Rigidbody 2D`.
 - The difference between these two components lies between the dimensionality of the physics simulation they handle.
+
+> [!Important]
+> There is a difference between `Rigidbody` and [[Collider Component]]s.
+> A good way to think about it is:
+> - A collider is a shape that can be hit, like a ground, or any static object.
+> - A `rigidbody` is the object that moves according to physics. 
 # Property Settings
 
 | **Property**            | **Function**                                                                                                                                                                                                                                                                                                                                                                     |
