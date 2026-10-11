@@ -8,3 +8,4 @@
 
 > To enable post-processing on the camera, make sure the Post Processing option is enabled in the Rendering section of the Camera component of Main Camera `GameObject`.
 > After the option is enabled, add a [[Global Volume]] object and assign a Post Processing profile.
+
